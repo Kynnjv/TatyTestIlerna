@@ -19,3 +19,11 @@ console.log('Banco, tiempo agotado, penalización, blancos y repaso OK')
 run('s=null;launch(bank,0,0,5,true,false)')
 assert.ok(run('s.orders.every(o=>o.length===4&&new Set(o).size===4)'))
 assert.equal(run('s.a=s.q.map(q=>q.correcta);grade(s).mark'),'10.00')
+
+assert.ok(run('fourOptions(bank)'))
+assert.ok(!run('fourOptions([{opciones:[1,2,3]}])'))
+assert.ok(run(`bank.every(q=>{
+ const original={...q,opciones:q.opciones.filter((_,i)=>i!==(q.correcta+1)%4),explicacionOpciones:q.explicacionOpciones.filter((_,i)=>i!==(q.correcta+1)%4)}
+ const updated=upgrade(original)
+ return fourOptions([updated])&&original.opciones.every((v,i)=>updated.opciones[i]===v)
+})`))
