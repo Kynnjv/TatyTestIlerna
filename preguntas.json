@@ -1,0 +1,842 @@
+[
+  {
+    "id": "luna-001",
+    "asignatura": 0,
+    "tema": "Planos",
+    "enunciado": "¿Qué plano separa las porciones anterior y posterior del cuerpo?",
+    "opciones": [
+      "Coronal",
+      "Sagital",
+      "Transversal"
+    ],
+    "correcta": 0,
+    "explicacion": "divide el cuerpo en frente y dorso",
+    "explicacionOpciones": [
+      "divide el cuerpo en frente y dorso",
+      "separa derecha e izquierda",
+      "separa arriba y abajo"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-002",
+    "asignatura": 0,
+    "tema": "Planos",
+    "enunciado": "¿Qué corte permite ver ambos riñones como en una vista frontal?",
+    "opciones": [
+      "Sagital medio",
+      "Coronal",
+      "Axial"
+    ],
+    "correcta": 1,
+    "explicacion": "muestra ambos lados de frente",
+    "explicacionOpciones": [
+      "pasa entre ambos riñones",
+      "muestra ambos lados de frente",
+      "ofrece una sección horizontal"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-003",
+    "asignatura": 0,
+    "tema": "Planos",
+    "enunciado": "¿Qué término indica mayor cercanía al origen de una extremidad?",
+    "opciones": [
+      "Distal",
+      "Superficial",
+      "Proximal"
+    ],
+    "correcta": 2,
+    "explicacion": "el codo es proximal a la muñeca",
+    "explicacionOpciones": [
+      "indica mayor distancia al origen",
+      "indica cercanía a la superficie",
+      "el codo es proximal a la muñeca"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-004",
+    "asignatura": 0,
+    "tema": "Planos",
+    "enunciado": "¿Qué eje va desde la cabeza hacia los pies?",
+    "opciones": [
+      "Transversal",
+      "Longitudinal",
+      "Anteroposterior"
+    ],
+    "correcta": 1,
+    "explicacion": "sigue la altura del cuerpo",
+    "explicacionOpciones": [
+      "va de lado a lado",
+      "sigue la altura del cuerpo",
+      "va del frente al dorso"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-005",
+    "asignatura": 0,
+    "tema": "Estructuras",
+    "enunciado": "¿Qué vértebra se articula directamente con el cráneo?",
+    "opciones": [
+      "Axis",
+      "C7",
+      "Atlas"
+    ],
+    "correcta": 2,
+    "explicacion": "es la primera cervical",
+    "explicacionOpciones": [
+      "es la segunda cervical",
+      "está en la base del cuello",
+      "es la primera cervical"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-006",
+    "asignatura": 0,
+    "tema": "Estructuras",
+    "enunciado": "¿Dónde está el órgano de Corti?",
+    "opciones": [
+      "Cóclea",
+      "Vestíbulo",
+      "Oído medio"
+    ],
+    "correcta": 0,
+    "explicacion": "contiene los receptores auditivos",
+    "explicacionOpciones": [
+      "contiene los receptores auditivos",
+      "participa en el equilibrio",
+      "contiene los huesecillos"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-007",
+    "asignatura": 0,
+    "tema": "Estructuras",
+    "enunciado": "¿Qué vía recoge el drenaje venoso encefálico antes de las yugulares internas?",
+    "opciones": [
+      "Polígono de Willis",
+      "Carótidas internas",
+      "Senos durales"
+    ],
+    "correcta": 2,
+    "explicacion": "recogen sangre venosa intracraneal",
+    "explicacionOpciones": [
+      "es una red arterial",
+      "llevan sangre arterial al encéfalo",
+      "recogen sangre venosa intracraneal"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-008",
+    "asignatura": 0,
+    "tema": "Estructuras",
+    "enunciado": "¿Qué estructura separa el tórax del abdomen?",
+    "opciones": [
+      "Diafragma",
+      "Pleura",
+      "Pericardio"
+    ],
+    "correcta": 0,
+    "explicacion": "forma un tabique muscular",
+    "explicacionOpciones": [
+      "forma un tabique muscular",
+      "recubre los pulmones y la cavidad pleural",
+      "rodea el corazón"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-009",
+    "asignatura": 1,
+    "tema": "Comunicación",
+    "enunciado": "¿Qué frase invita a una respuesta amplia?",
+    "opciones": [
+      "¿Estás mejor?",
+      "¿Cómo te sentís hoy?",
+      "¿Te duele acá?"
+    ],
+    "correcta": 1,
+    "explicacion": "permite una descripción libre",
+    "explicacionOpciones": [
+      "sugiere una respuesta binaria",
+      "permite una descripción libre",
+      "limita la respuesta a una zona"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-010",
+    "asignatura": 1,
+    "tema": "Comunicación",
+    "enunciado": "¿Qué conducta muestra escucha activa?",
+    "opciones": [
+      "Resumir lo escuchado",
+      "Completar las frases",
+      "Cambiar de tema"
+    ],
+    "correcta": 0,
+    "explicacion": "permite confirmar el sentido",
+    "explicacionOpciones": [
+      "permite confirmar el sentido",
+      "puede imponer una interpretación",
+      "interrumpe el relato"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-011",
+    "asignatura": 1,
+    "tema": "Comunicación",
+    "enunciado": "¿Cómo comprobás que se entendió una explicación?",
+    "opciones": [
+      "Preguntar si está todo claro",
+      "Pedir que la explique con sus palabras",
+      "Repetirla más fuerte"
+    ],
+    "correcta": 1,
+    "explicacion": "permite detectar dudas",
+    "explicacionOpciones": [
+      "un sí puede ocultar dudas",
+      "permite detectar dudas",
+      "el volumen no demuestra comprensión"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-012",
+    "asignatura": 1,
+    "tema": "Comunicación",
+    "enunciado": "¿Qué elemento pertenece al lenguaje no verbal?",
+    "opciones": [
+      "Vocabulario",
+      "Sintaxis",
+      "Postura"
+    ],
+    "correcta": 2,
+    "explicacion": "transmite información corporal",
+    "explicacionOpciones": [
+      "son las palabras elegidas",
+      "organiza las palabras",
+      "transmite información corporal"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-013",
+    "asignatura": 1,
+    "tema": "Organización",
+    "enunciado": "¿Qué significa FIFO en un almacén?",
+    "opciones": [
+      "Primero en caducar, primero en salir",
+      "Primero en entrar, primero en salir",
+      "Último en entrar, primero en salir"
+    ],
+    "correcta": 1,
+    "explicacion": "se prioriza el orden de entrada",
+    "explicacionOpciones": [
+      "corresponde a FEFO",
+      "se prioriza el orden de entrada",
+      "corresponde a LIFO"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-014",
+    "asignatura": 1,
+    "tema": "Organización",
+    "enunciado": "¿Qué registra un inventario físico?",
+    "opciones": [
+      "Compras futuras",
+      "Consumo previsto",
+      "Existencias reales"
+    ],
+    "correcta": 2,
+    "explicacion": "se cuentan los productos presentes",
+    "explicacionOpciones": [
+      "pertenecen a la planificación",
+      "es una estimación",
+      "se cuentan los productos presentes"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-015",
+    "asignatura": 1,
+    "tema": "Organización",
+    "enunciado": "¿Qué documento acompaña habitualmente la entrega de mercancía?",
+    "opciones": [
+      "Albarán",
+      "Presupuesto",
+      "Pedido"
+    ],
+    "correcta": 0,
+    "explicacion": "detalla lo entregado",
+    "explicacionOpciones": [
+      "detalla lo entregado",
+      "anticipa un coste",
+      "solicita productos"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-016",
+    "asignatura": 1,
+    "tema": "Organización",
+    "enunciado": "¿Qué define el stock de seguridad?",
+    "opciones": [
+      "Capacidad total",
+      "Consumo mensual",
+      "Reserva ante imprevistos"
+    ],
+    "correcta": 2,
+    "explicacion": "amortigua retrasos o picos de demanda",
+    "explicacionOpciones": [
+      "indica el espacio máximo",
+      "describe una salida durante un periodo",
+      "amortigua retrasos o picos de demanda"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-017",
+    "asignatura": 2,
+    "tema": "Evidencias",
+    "enunciado": "¿Qué documenta la cadena de custodia?",
+    "opciones": [
+      "El recorrido de una evidencia",
+      "La sentencia",
+      "El diagnóstico clínico"
+    ],
+    "correcta": 0,
+    "explicacion": "registra entregas y responsables",
+    "explicacionOpciones": [
+      "registra entregas y responsables",
+      "es una decisión judicial",
+      "describe un estado de salud"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-018",
+    "asignatura": 2,
+    "tema": "Evidencias",
+    "enunciado": "¿Qué permite distinguir dos muestras del mismo caso?",
+    "opciones": [
+      "Nombre del caso",
+      "Código único de muestra",
+      "Fecha del suceso"
+    ],
+    "correcta": 1,
+    "explicacion": "distingue cada elemento",
+    "explicacionOpciones": [
+      "es común a ambas",
+      "distingue cada elemento",
+      "puede coincidir"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-019",
+    "asignatura": 2,
+    "tema": "Evidencias",
+    "enunciado": "¿Qué aporta una escala métrica en una fotografía pericial?",
+    "opciones": [
+      "Referencia de tamaño",
+      "Hora exacta",
+      "Identidad del autor"
+    ],
+    "correcta": 0,
+    "explicacion": "permite comparar dimensiones en el mismo plano",
+    "explicacionOpciones": [
+      "permite comparar dimensiones en el mismo plano",
+      "requiere un registro temporal",
+      "requiere atribución"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-020",
+    "asignatura": 2,
+    "tema": "Evidencias",
+    "enunciado": "¿Qué es una muestra de referencia?",
+    "opciones": [
+      "Material sin identificar",
+      "Material de origen conocido",
+      "Un informe pericial"
+    ],
+    "correcta": 1,
+    "explicacion": "sirve de comparación",
+    "explicacionOpciones": [
+      "su origen se investiga",
+      "sirve de comparación",
+      "es un documento interpretativo"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-021",
+    "asignatura": 2,
+    "tema": "Disciplinas",
+    "enunciado": "¿Qué estudia la dactiloscopia?",
+    "opciones": [
+      "Dientes",
+      "Huesos",
+      "Huellas digitales"
+    ],
+    "correcta": 2,
+    "explicacion": "analiza crestas papilares de los dedos",
+    "explicacionOpciones": [
+      "corresponden a odontología",
+      "corresponden a osteología",
+      "analiza crestas papilares de los dedos"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-022",
+    "asignatura": 2,
+    "tema": "Disciplinas",
+    "enunciado": "¿Qué estudia la tanatología forense?",
+    "opciones": [
+      "La escritura",
+      "La muerte y sus fenómenos",
+      "Los insectos"
+    ],
+    "correcta": 1,
+    "explicacion": "incluye cambios post mortem",
+    "explicacionOpciones": [
+      "corresponde a pericia caligráfica",
+      "incluye cambios post mortem",
+      "los estudia la entomología"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-023",
+    "asignatura": 2,
+    "tema": "Disciplinas",
+    "enunciado": "¿Qué especialidad compara fichas dentales para identificar personas?",
+    "opciones": [
+      "Toxicología",
+      "Entomología",
+      "Odontología forense"
+    ],
+    "correcta": 2,
+    "explicacion": "analiza piezas y tratamientos dentales",
+    "explicacionOpciones": [
+      "estudia sustancias y efectos",
+      "estudia insectos",
+      "analiza piezas y tratamientos dentales"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-024",
+    "asignatura": 2,
+    "tema": "Disciplinas",
+    "enunciado": "¿Qué describe el término rigor mortis?",
+    "opciones": [
+      "Rigidez muscular",
+      "Enfriamiento",
+      "Livideces"
+    ],
+    "correcta": 0,
+    "explicacion": "aparece tras la muerte",
+    "explicacionOpciones": [
+      "aparece tras la muerte",
+      "se denomina algor mortis",
+      "se relacionan con el depósito de sangre por gravedad"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-025",
+    "asignatura": 3,
+    "tema": "Perfil profesional",
+    "enunciado": "¿Cuál es un ejemplo de aptitud?",
+    "opciones": [
+      "Predisposición a colaborar",
+      "Interés por la sanidad",
+      "Capacidad de cálculo"
+    ],
+    "correcta": 2,
+    "explicacion": "es una habilidad",
+    "explicacionOpciones": [
+      "es una actitud",
+      "es una preferencia",
+      "es una habilidad"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-026",
+    "asignatura": 3,
+    "tema": "Perfil profesional",
+    "enunciado": "¿Qué representa una actitud?",
+    "opciones": [
+      "Disposición a aprender",
+      "Dominio de Excel",
+      "Título académico"
+    ],
+    "correcta": 0,
+    "explicacion": "expresa una postura ante el aprendizaje",
+    "explicacionOpciones": [
+      "expresa una postura ante el aprendizaje",
+      "es una competencia técnica",
+      "acredita formación"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-027",
+    "asignatura": 3,
+    "tema": "Perfil profesional",
+    "enunciado": "En un DAFO, ¿qué es una fortaleza?",
+    "opciones": [
+      "Cambio externo favorable",
+      "Recurso interno favorable",
+      "Limitación interna"
+    ],
+    "correcta": 1,
+    "explicacion": "depende del perfil propio",
+    "explicacionOpciones": [
+      "es una oportunidad",
+      "depende del perfil propio",
+      "es una debilidad"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-028",
+    "asignatura": 3,
+    "tema": "Perfil profesional",
+    "enunciado": "¿Qué objetivo es medible y tiene fecha límite?",
+    "opciones": [
+      "Resolver 20 preguntas antes del viernes",
+      "Estudiar más",
+      "Mejorar pronto"
+    ],
+    "correcta": 0,
+    "explicacion": "incluye cantidad y plazo",
+    "explicacionOpciones": [
+      "incluye cantidad y plazo",
+      "no fija cantidad ni fecha",
+      "no define un indicador"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-029",
+    "asignatura": 3,
+    "tema": "Búsqueda de empleo",
+    "enunciado": "¿Qué sitúa primero un CV cronológico inverso?",
+    "opciones": [
+      "Experiencia más antigua",
+      "Experiencia más reciente",
+      "Todas las aptitudes"
+    ],
+    "correcta": 1,
+    "explicacion": "retrocede en el tiempo",
+    "explicacionOpciones": [
+      "es orden cronológico directo",
+      "retrocede en el tiempo",
+      "es una agrupación por habilidades"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-030",
+    "asignatura": 3,
+    "tema": "Búsqueda de empleo",
+    "enunciado": "¿Para qué sirve una carta de presentación?",
+    "opciones": [
+      "Certificar un título",
+      "Formalizar la contratación",
+      "Relacionar el perfil con la vacante"
+    ],
+    "correcta": 2,
+    "explicacion": "explica el encaje",
+    "explicacionOpciones": [
+      "lo hace la institución educativa",
+      "corresponde al contrato",
+      "explica el encaje"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-031",
+    "asignatura": 3,
+    "tema": "Búsqueda de empleo",
+    "enunciado": "¿Qué es una autocandidatura?",
+    "opciones": [
+      "Responder a un anuncio",
+      "Postularse sin oferta publicada",
+      "Recibir una invitación"
+    ],
+    "correcta": 1,
+    "explicacion": "la iniciativa parte del candidato",
+    "explicacionOpciones": [
+      "ya existe una oferta",
+      "la iniciativa parte del candidato",
+      "la iniciativa es externa"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-032",
+    "asignatura": 3,
+    "tema": "Búsqueda de empleo",
+    "enunciado": "¿Qué representa la R en el método STAR de entrevistas?",
+    "opciones": [
+      "Riesgo",
+      "Responsabilidad",
+      "Resultado"
+    ],
+    "correcta": 2,
+    "explicacion": "expone qué se logró",
+    "explicacionOpciones": [
+      "no es una fase de STAR",
+      "puede formar parte de la tarea",
+      "expone qué se logró"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-033",
+    "asignatura": 4,
+    "tema": "Física",
+    "enunciado": "¿Qué tipo de radiación es una partícula alfa?",
+    "opciones": [
+      "Corpuscular",
+      "Electromagnética",
+      "Acústica"
+    ],
+    "correcta": 0,
+    "explicacion": "es un núcleo de helio",
+    "explicacionOpciones": [
+      "es un núcleo de helio",
+      "está formada por fotones",
+      "es una onda mecánica"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-034",
+    "asignatura": 4,
+    "tema": "Física",
+    "enunciado": "¿Qué ocurre con el fotón en una interacción Compton típica?",
+    "opciones": [
+      "Se absorbe por completo",
+      "Aumenta su energía sin aporte",
+      "Se dispersa con menor energía"
+    ],
+    "correcta": 2,
+    "explicacion": "transfiere energía a un electrón",
+    "explicacionOpciones": [
+      "describe el efecto fotoeléctrico",
+      "violaría la conservación de energía",
+      "transfiere energía a un electrón"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-035",
+    "asignatura": 4,
+    "tema": "Física",
+    "enunciado": "Un detector registra 12 de 60 partículas incidentes. ¿Cuál es su eficiencia?",
+    "opciones": [
+      "20 %",
+      "5 %",
+      "80 %"
+    ],
+    "correcta": 0,
+    "explicacion": "12 dividido por 60 es 0,2",
+    "explicacionOpciones": [
+      "12 dividido por 60 es 0,2",
+      "confunde el cociente inverso con un porcentaje",
+      "es la fracción no registrada"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-036",
+    "asignatura": 4,
+    "tema": "Física",
+    "enunciado": "¿Qué fracción de intensidad queda al duplicar la distancia a una fuente puntual isotrópica en vacío?",
+    "opciones": [
+      "La mitad",
+      "Un cuarto",
+      "El doble"
+    ],
+    "correcta": 1,
+    "explicacion": "la intensidad varía con el inverso del cuadrado",
+    "explicacionOpciones": [
+      "supondría una ley lineal inversa",
+      "la intensidad varía con el inverso del cuadrado",
+      "la intensidad disminuye al alejarse"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-037",
+    "asignatura": 4,
+    "tema": "Magnitudes",
+    "enunciado": "¿Qué unidad expresa actividad radiactiva?",
+    "opciones": [
+      "Becquerel",
+      "Gray",
+      "Sievert"
+    ],
+    "correcta": 0,
+    "explicacion": "una desintegración por segundo",
+    "explicacionOpciones": [
+      "una desintegración por segundo",
+      "mide dosis absorbida",
+      "expresa dosis equivalente o efectiva"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-038",
+    "asignatura": 4,
+    "tema": "Magnitudes",
+    "enunciado": "¿Qué magnitud se expresa en gray?",
+    "opciones": [
+      "Actividad",
+      "Dosis absorbida",
+      "Tiempo"
+    ],
+    "correcta": 1,
+    "explicacion": "energía depositada por unidad de masa",
+    "explicacionOpciones": [
+      "se mide en becquerel",
+      "energía depositada por unidad de masa",
+      "se mide en segundos"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-039",
+    "asignatura": 4,
+    "tema": "Magnitudes",
+    "enunciado": "¿Qué representa un periodo de semidesintegración?",
+    "opciones": [
+      "Tiempo hasta actividad nula",
+      "Distancia a la fuente",
+      "Tiempo para reducir a la mitad los núcleos originales sin desintegrar"
+    ],
+    "correcta": 2,
+    "explicacion": "describe el decaimiento estadístico",
+    "explicacionOpciones": [
+      "no es una reducción del 50 %",
+      "es una longitud",
+      "describe el decaimiento estadístico"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  },
+  {
+    "id": "luna-040",
+    "asignatura": 4,
+    "tema": "Magnitudes",
+    "enunciado": "¿Cuántos microsieverts equivalen a 0,5 mSv?",
+    "opciones": [
+      "50",
+      "500",
+      "5000"
+    ],
+    "correcta": 1,
+    "explicacion": "un milisievert contiene mil microsieverts",
+    "explicacionOpciones": [
+      "falta un factor diez",
+      "un milisievert contiene mil microsieverts",
+      "excede el valor por un factor diez"
+    ],
+    "peso": 1,
+    "fuente": "Práctica original",
+    "verificada": false
+  }
+]
