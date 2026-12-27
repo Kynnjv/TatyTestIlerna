@@ -55,3 +55,11 @@ for (const [i,n] of [56,112,80,76,196].entries()){
 }
 assert.equal(new Set(bank.filter(q=>q.id.startsWith('nr-')).map(q=>q.referencia)).size,22)
 console.log("Las 5 asignaturas y las 22 referencias están cubiertas")
+assert.equal(run('new Set(Object.values(messages).flat()).size'),30)
+assert.equal(run('new Set(Array.from({length:8},(_,i)=>landscape(i))).size'),8)
+run('for(let j=0;j<100;j++){let r={};deal(r);if(r.card.scene===log[0].card.scene||r.card.line===log[0].card.line)throw Error("postal repetida");log[0].card=r.card}')
+assert.ok(run('postcard(log[0],0).includes("Otra postal de Luna")'))
+for(const [g,r,expected] of [
+ [{ok:1,mark:10},{q:[1]},'perfect'],[{mark:6},{cut:5},'pass'],[{mark:4,bad:2,blank:1},{cut:5},'practice'],[{mark:2},{auto:true},'timeout'],[{mark:1,blank:4,bad:1},{cut:5},'blank']
+])assert.equal(run('mood('+JSON.stringify(r)+','+JSON.stringify(g)+')'),expected)
+console.log("8 postales, 30 frases y 100 cambios sin repetir")
