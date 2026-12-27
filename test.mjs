@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import assert from 'node:assert/strict'
 const bank=JSON.parse(fs.readFileSync('preguntas.json'))
 assert.equal(new Set(bank.map(q=>q.id)).size,bank.length)
-for(const q of bank){assert.ok(q.opciones[q.correcta]);assert.equal(q.explicacionOpciones.length,q.opciones.length)}
+for(const q of bank){assert.equal(q.opciones.length,4);assert.equal(new Set(q.opciones).size,4);assert.equal(q.explicacionOpciones[q.correcta],q.explicacion);assert.ok(q.opciones[q.correcta]);assert.equal(q.explicacionOpciones.length,q.opciones.length)}
 const el={},ctx={document:{getElementById:id=>el[id]??={},addEventListener(){}},window:{addEventListener(){}},performance,localStorage:{},setInterval(){},scrollTo(){},bankInput:bank}
 vm.runInNewContext(fs.readFileSync('app.js','utf8').replace(/init\(\)\s*$/,'')+';bank=bankInput;',ctx)
 const run=x=>vm.runInNewContext(x,ctx)
@@ -15,3 +15,7 @@ assert.equal(run('failed(0).size'),1)
 run('retry(0)')
 assert.equal(run('s.q.length'),1)
 console.log('Banco, tiempo agotado, penalización, blancos y repaso OK')
+
+run('s=null;launch(bank,0,0,5,true,false)')
+assert.ok(run('s.orders.every(o=>o.length===4&&new Set(o).size===4)'))
+assert.equal(run('s.a=s.q.map(q=>q.correcta);grade(s).mark'),'10.00')
