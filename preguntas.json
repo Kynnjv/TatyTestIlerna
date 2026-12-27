@@ -7,14 +7,16 @@
     "opciones": [
       "Coronal",
       "Sagital",
-      "Transversal"
+      "Transversal",
+      "Oblicuo"
     ],
     "correcta": 0,
     "explicacion": "divide el cuerpo en frente y dorso",
     "explicacionOpciones": [
       "divide el cuerpo en frente y dorso",
       "separa derecha e izquierda",
-      "separa arriba y abajo"
+      "separa arriba y abajo",
+      "corta el cuerpo en ángulo respecto de los planos principales"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -28,14 +30,16 @@
     "opciones": [
       "Sagital medio",
       "Coronal",
-      "Axial"
+      "Axial",
+      "Sagital lateral"
     ],
     "correcta": 1,
     "explicacion": "muestra ambos lados de frente",
     "explicacionOpciones": [
       "pasa entre ambos riñones",
       "muestra ambos lados de frente",
-      "ofrece una sección horizontal"
+      "ofrece una sección horizontal",
+      "muestra un lado a una distancia determinada de la línea media"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -49,14 +53,16 @@
     "opciones": [
       "Distal",
       "Superficial",
-      "Proximal"
+      "Proximal",
+      "Medial"
     ],
     "correcta": 2,
     "explicacion": "el codo es proximal a la muñeca",
     "explicacionOpciones": [
       "indica mayor distancia al origen",
       "indica cercanía a la superficie",
-      "el codo es proximal a la muñeca"
+      "el codo es proximal a la muñeca",
+      "indica proximidad al plano medio del cuerpo"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -69,15 +75,17 @@
     "enunciado": "¿Qué eje va desde la cabeza hacia los pies?",
     "opciones": [
       "Transversal",
-      "Longitudinal",
-      "Anteroposterior"
+      "Diagonal",
+      "Anteroposterior",
+      "Longitudinal"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "sigue la altura del cuerpo",
     "explicacionOpciones": [
       "va de lado a lado",
-      "sigue la altura del cuerpo",
-      "va del frente al dorso"
+      "combina direcciones sin seguir el eje vertical",
+      "va del frente al dorso",
+      "sigue la altura del cuerpo"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -91,14 +99,16 @@
     "opciones": [
       "Axis",
       "C7",
-      "Atlas"
+      "Atlas",
+      "C3"
     ],
     "correcta": 2,
     "explicacion": "es la primera cervical",
     "explicacionOpciones": [
       "es la segunda cervical",
       "está en la base del cuello",
-      "es la primera cervical"
+      "es la primera cervical",
+      "se sitúa por debajo del axis"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -112,14 +122,16 @@
     "opciones": [
       "Cóclea",
       "Vestíbulo",
-      "Oído medio"
+      "Oído medio",
+      "Conducto auditivo externo"
     ],
     "correcta": 0,
     "explicacion": "contiene los receptores auditivos",
     "explicacionOpciones": [
       "contiene los receptores auditivos",
       "participa en el equilibrio",
-      "contiene los huesecillos"
+      "contiene los huesecillos",
+      "conduce el sonido hacia el tímpano"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -133,13 +145,15 @@
     "opciones": [
       "Polígono de Willis",
       "Carótidas internas",
+      "Arterias vertebrales",
       "Senos durales"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "recogen sangre venosa intracraneal",
     "explicacionOpciones": [
       "es una red arterial",
       "llevan sangre arterial al encéfalo",
+      "aportan sangre a la circulación posterior",
       "recogen sangre venosa intracraneal"
     ],
     "peso": 1,
@@ -154,14 +168,16 @@
     "opciones": [
       "Diafragma",
       "Pleura",
-      "Pericardio"
+      "Pericardio",
+      "Mediastino"
     ],
     "correcta": 0,
     "explicacion": "forma un tabique muscular",
     "explicacionOpciones": [
       "forma un tabique muscular",
       "recubre los pulmones y la cavidad pleural",
-      "rodea el corazón"
+      "rodea el corazón",
+      "es el espacio entre ambos pulmones"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -175,14 +191,16 @@
     "opciones": [
       "¿Estás mejor?",
       "¿Cómo te sentís hoy?",
-      "¿Te duele acá?"
+      "¿Te duele acá?",
+      "¿Dormiste bien anoche?"
     ],
     "correcta": 1,
     "explicacion": "permite una descripción libre",
     "explicacionOpciones": [
       "sugiere una respuesta binaria",
       "permite una descripción libre",
-      "limita la respuesta a una zona"
+      "limita la respuesta a una zona",
+      "permite responder con un sí o un no"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -194,16 +212,18 @@
     "tema": "Comunicación",
     "enunciado": "¿Qué conducta muestra escucha activa?",
     "opciones": [
-      "Resumir lo escuchado",
+      "Dar consejos antes de escuchar el relato",
       "Completar las frases",
-      "Cambiar de tema"
+      "Cambiar de tema",
+      "Resumir lo escuchado"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "permite confirmar el sentido",
     "explicacionOpciones": [
-      "permite confirmar el sentido",
+      "anticipa una solución sin conocer el problema",
       "puede imponer una interpretación",
-      "interrumpe el relato"
+      "interrumpe el relato",
+      "permite confirmar el sentido"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -217,14 +237,16 @@
     "opciones": [
       "Preguntar si está todo claro",
       "Pedir que la explique con sus palabras",
-      "Repetirla más fuerte"
+      "Repetirla más fuerte",
+      "Entregar un folleto"
     ],
     "correcta": 1,
     "explicacion": "permite detectar dudas",
     "explicacionOpciones": [
       "un sí puede ocultar dudas",
       "permite detectar dudas",
-      "el volumen no demuestra comprensión"
+      "el volumen no demuestra comprensión",
+      "ofrece información pero no verifica su comprensión"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -238,14 +260,16 @@
     "opciones": [
       "Vocabulario",
       "Sintaxis",
-      "Postura"
+      "Postura",
+      "Elección de sinónimos"
     ],
     "correcta": 2,
     "explicacion": "transmite información corporal",
     "explicacionOpciones": [
       "son las palabras elegidas",
       "organiza las palabras",
-      "transmite información corporal"
+      "transmite información corporal",
+      "forma parte del lenguaje verbal"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -259,14 +283,16 @@
     "opciones": [
       "Primero en caducar, primero en salir",
       "Primero en entrar, primero en salir",
-      "Último en entrar, primero en salir"
+      "Último en entrar, primero en salir",
+      "Primero en caducar, último en salir"
     ],
     "correcta": 1,
     "explicacion": "se prioriza el orden de entrada",
     "explicacionOpciones": [
       "corresponde a FEFO",
       "se prioriza el orden de entrada",
-      "corresponde a LIFO"
+      "corresponde a LIFO",
+      "usa la caducidad en lugar de la entrada"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -280,13 +306,15 @@
     "opciones": [
       "Compras futuras",
       "Consumo previsto",
+      "Coste previsto del próximo pedido",
       "Existencias reales"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "se cuentan los productos presentes",
     "explicacionOpciones": [
       "pertenecen a la planificación",
       "es una estimación",
+      "es una estimación de compras",
       "se cuentan los productos presentes"
     ],
     "peso": 1,
@@ -301,14 +329,16 @@
     "opciones": [
       "Albarán",
       "Presupuesto",
-      "Pedido"
+      "Pedido",
+      "Factura proforma"
     ],
     "correcta": 0,
     "explicacion": "detalla lo entregado",
     "explicacionOpciones": [
       "detalla lo entregado",
       "anticipa un coste",
-      "solicita productos"
+      "solicita productos",
+      "anticipa las condiciones económicas de una operación"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -322,14 +352,16 @@
     "opciones": [
       "Capacidad total",
       "Consumo mensual",
-      "Reserva ante imprevistos"
+      "Reserva ante imprevistos",
+      "Punto de pedido"
     ],
     "correcta": 2,
     "explicacion": "amortigua retrasos o picos de demanda",
     "explicacionOpciones": [
       "indica el espacio máximo",
       "describe una salida durante un periodo",
-      "amortigua retrasos o picos de demanda"
+      "amortigua retrasos o picos de demanda",
+      "es el nivel que indica cuándo reponer existencias"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -341,16 +373,18 @@
     "tema": "Evidencias",
     "enunciado": "¿Qué documenta la cadena de custodia?",
     "opciones": [
-      "El recorrido de una evidencia",
+      "La causa del fallecimiento",
       "La sentencia",
-      "El diagnóstico clínico"
+      "El diagnóstico clínico",
+      "El recorrido de una evidencia"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "registra entregas y responsables",
     "explicacionOpciones": [
-      "registra entregas y responsables",
+      "es una conclusión médico-forense",
       "es una decisión judicial",
-      "describe un estado de salud"
+      "describe un estado de salud",
+      "registra entregas y responsables"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -364,14 +398,16 @@
     "opciones": [
       "Nombre del caso",
       "Código único de muestra",
-      "Fecha del suceso"
+      "Fecha del suceso",
+      "Nombre del laboratorio"
     ],
     "correcta": 1,
     "explicacion": "distingue cada elemento",
     "explicacionOpciones": [
       "es común a ambas",
       "distingue cada elemento",
-      "puede coincidir"
+      "puede coincidir",
+      "puede ser el mismo para las dos muestras"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -385,14 +421,16 @@
     "opciones": [
       "Referencia de tamaño",
       "Hora exacta",
-      "Identidad del autor"
+      "Identidad del autor",
+      "Composición química"
     ],
     "correcta": 0,
     "explicacion": "permite comparar dimensiones en el mismo plano",
     "explicacionOpciones": [
       "permite comparar dimensiones en el mismo plano",
       "requiere un registro temporal",
-      "requiere atribución"
+      "requiere atribución",
+      "requiere un análisis del material"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -406,14 +444,16 @@
     "opciones": [
       "Material sin identificar",
       "Material de origen conocido",
-      "Un informe pericial"
+      "Un informe pericial",
+      "Una fotografía del lugar"
     ],
     "correcta": 1,
     "explicacion": "sirve de comparación",
     "explicacionOpciones": [
       "su origen se investiga",
       "sirve de comparación",
-      "es un documento interpretativo"
+      "es un documento interpretativo",
+      "documenta la escena sin aportar una muestra física"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -427,13 +467,15 @@
     "opciones": [
       "Dientes",
       "Huesos",
+      "Huellas de los labios",
       "Huellas digitales"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "analiza crestas papilares de los dedos",
     "explicacionOpciones": [
       "corresponden a odontología",
       "corresponden a osteología",
+      "las estudia la queiloscopia",
       "analiza crestas papilares de los dedos"
     ],
     "peso": 1,
@@ -448,14 +490,16 @@
     "opciones": [
       "La escritura",
       "La muerte y sus fenómenos",
-      "Los insectos"
+      "Los insectos",
+      "Los proyectiles"
     ],
     "correcta": 1,
     "explicacion": "incluye cambios post mortem",
     "explicacionOpciones": [
       "corresponde a pericia caligráfica",
       "incluye cambios post mortem",
-      "los estudia la entomología"
+      "los estudia la entomología",
+      "son objeto de la balística"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -469,14 +513,16 @@
     "opciones": [
       "Toxicología",
       "Entomología",
-      "Odontología forense"
+      "Odontología forense",
+      "Antropología social"
     ],
     "correcta": 2,
     "explicacion": "analiza piezas y tratamientos dentales",
     "explicacionOpciones": [
       "estudia sustancias y efectos",
       "estudia insectos",
-      "analiza piezas y tratamientos dentales"
+      "analiza piezas y tratamientos dentales",
+      "estudia las sociedades y sus culturas"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -490,14 +536,16 @@
     "opciones": [
       "Rigidez muscular",
       "Enfriamiento",
-      "Livideces"
+      "Livideces",
+      "Descomposición de los tejidos"
     ],
     "correcta": 0,
     "explicacion": "aparece tras la muerte",
     "explicacionOpciones": [
       "aparece tras la muerte",
       "se denomina algor mortis",
-      "se relacionan con el depósito de sangre por gravedad"
+      "se relacionan con el depósito de sangre por gravedad",
+      "es propia de la putrefacción"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -511,14 +559,16 @@
     "opciones": [
       "Predisposición a colaborar",
       "Interés por la sanidad",
-      "Capacidad de cálculo"
+      "Capacidad de cálculo",
+      "Preferencia por trabajar al aire libre"
     ],
     "correcta": 2,
     "explicacion": "es una habilidad",
     "explicacionOpciones": [
       "es una actitud",
       "es una preferencia",
-      "es una habilidad"
+      "es una habilidad",
+      "expresa un interés laboral"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -530,16 +580,18 @@
     "tema": "Perfil profesional",
     "enunciado": "¿Qué representa una actitud?",
     "opciones": [
-      "Disposición a aprender",
+      "Certificado de idiomas",
       "Dominio de Excel",
-      "Título académico"
+      "Título académico",
+      "Disposición a aprender"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "expresa una postura ante el aprendizaje",
     "explicacionOpciones": [
-      "expresa una postura ante el aprendizaje",
+      "acredita un nivel de competencia lingüística",
       "es una competencia técnica",
-      "acredita formación"
+      "acredita formación",
+      "expresa una postura ante el aprendizaje"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -553,14 +605,16 @@
     "opciones": [
       "Cambio externo favorable",
       "Recurso interno favorable",
-      "Limitación interna"
+      "Limitación interna",
+      "Riesgo externo"
     ],
     "correcta": 1,
     "explicacion": "depende del perfil propio",
     "explicacionOpciones": [
       "es una oportunidad",
       "depende del perfil propio",
-      "es una debilidad"
+      "es una debilidad",
+      "es una amenaza"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -574,14 +628,16 @@
     "opciones": [
       "Resolver 20 preguntas antes del viernes",
       "Estudiar más",
-      "Mejorar pronto"
+      "Mejorar pronto",
+      "Estudiar cada vez que pueda"
     ],
     "correcta": 0,
     "explicacion": "incluye cantidad y plazo",
     "explicacionOpciones": [
       "incluye cantidad y plazo",
       "no fija cantidad ni fecha",
-      "no define un indicador"
+      "no define un indicador",
+      "no fija una cantidad ni una fecha límite"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -595,14 +651,16 @@
     "opciones": [
       "Experiencia más antigua",
       "Experiencia más reciente",
-      "Todas las aptitudes"
+      "Todas las aptitudes",
+      "La experiencia de mayor duración"
     ],
     "correcta": 1,
     "explicacion": "retrocede en el tiempo",
     "explicacionOpciones": [
       "es orden cronológico directo",
       "retrocede en el tiempo",
-      "es una agrupación por habilidades"
+      "es una agrupación por habilidades",
+      "la duración no determina la fecha"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -616,13 +674,15 @@
     "opciones": [
       "Certificar un título",
       "Formalizar la contratación",
+      "Enumerar todas las asignaturas cursadas",
       "Relacionar el perfil con la vacante"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "explica el encaje",
     "explicacionOpciones": [
       "lo hace la institución educativa",
       "corresponde al contrato",
+      "ese detalle corresponde al expediente académico",
       "explica el encaje"
     ],
     "peso": 1,
@@ -637,14 +697,16 @@
     "opciones": [
       "Responder a un anuncio",
       "Postularse sin oferta publicada",
-      "Recibir una invitación"
+      "Recibir una invitación",
+      "Participar en una entrevista convocada por la empresa"
     ],
     "correcta": 1,
     "explicacion": "la iniciativa parte del candidato",
     "explicacionOpciones": [
       "ya existe una oferta",
       "la iniciativa parte del candidato",
-      "la iniciativa es externa"
+      "la iniciativa es externa",
+      "es una fase de selección"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -658,14 +720,16 @@
     "opciones": [
       "Riesgo",
       "Responsabilidad",
-      "Resultado"
+      "Resultado",
+      "Recomendación"
     ],
     "correcta": 2,
     "explicacion": "expone qué se logró",
     "explicacionOpciones": [
       "no es una fase de STAR",
       "puede formar parte de la tarea",
-      "expone qué se logró"
+      "expone qué se logró",
+      "no es la etapa final del método"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -679,14 +743,16 @@
     "opciones": [
       "Corpuscular",
       "Electromagnética",
-      "Acústica"
+      "Acústica",
+      "Ultravioleta"
     ],
     "correcta": 0,
     "explicacion": "es un núcleo de helio",
     "explicacionOpciones": [
       "es un núcleo de helio",
       "está formada por fotones",
-      "es una onda mecánica"
+      "es una onda mecánica",
+      "es radiación electromagnética"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -700,14 +766,16 @@
     "opciones": [
       "Se absorbe por completo",
       "Aumenta su energía sin aporte",
-      "Se dispersa con menor energía"
+      "Se dispersa con menor energía",
+      "Se transforma en un par electrón-positrón"
     ],
     "correcta": 2,
     "explicacion": "transfiere energía a un electrón",
     "explicacionOpciones": [
       "describe el efecto fotoeléctrico",
       "violaría la conservación de energía",
-      "transfiere energía a un electrón"
+      "transfiere energía a un electrón",
+      "describe la producción de pares"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -719,16 +787,18 @@
     "tema": "Física",
     "enunciado": "Un detector registra 12 de 60 partículas incidentes. ¿Cuál es su eficiencia?",
     "opciones": [
-      "20 %",
+      "40 %",
       "5 %",
-      "80 %"
+      "80 %",
+      "20 %"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "12 dividido por 60 es 0,2",
     "explicacionOpciones": [
-      "12 dividido por 60 es 0,2",
+      "equivaldría a registrar 24 de las 60 partículas",
       "confunde el cociente inverso con un porcentaje",
-      "es la fracción no registrada"
+      "es la fracción no registrada",
+      "12 dividido por 60 es 0,2"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -742,14 +812,16 @@
     "opciones": [
       "La mitad",
       "Un cuarto",
-      "El doble"
+      "El doble",
+      "Un octavo"
     ],
     "correcta": 1,
     "explicacion": "la intensidad varía con el inverso del cuadrado",
     "explicacionOpciones": [
       "supondría una ley lineal inversa",
       "la intensidad varía con el inverso del cuadrado",
-      "la intensidad disminuye al alejarse"
+      "la intensidad disminuye al alejarse",
+      "correspondería a una relación inversa con el cubo de la distancia"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -763,14 +835,16 @@
     "opciones": [
       "Becquerel",
       "Gray",
-      "Sievert"
+      "Sievert",
+      "Culombio"
     ],
     "correcta": 0,
     "explicacion": "una desintegración por segundo",
     "explicacionOpciones": [
       "una desintegración por segundo",
       "mide dosis absorbida",
-      "expresa dosis equivalente o efectiva"
+      "expresa dosis equivalente o efectiva",
+      "mide carga eléctrica"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -783,15 +857,17 @@
     "enunciado": "¿Qué magnitud se expresa en gray?",
     "opciones": [
       "Actividad",
-      "Dosis absorbida",
-      "Tiempo"
+      "Energía",
+      "Tiempo",
+      "Dosis absorbida"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "energía depositada por unidad de masa",
     "explicacionOpciones": [
       "se mide en becquerel",
-      "energía depositada por unidad de masa",
-      "se mide en segundos"
+      "se expresa en julios",
+      "se mide en segundos",
+      "energía depositada por unidad de masa"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -805,14 +881,16 @@
     "opciones": [
       "Tiempo hasta actividad nula",
       "Distancia a la fuente",
-      "Tiempo para reducir a la mitad los núcleos originales sin desintegrar"
+      "Tiempo para reducir a la mitad los núcleos originales sin desintegrar",
+      "Tiempo hasta que queda un cuarto de los núcleos originales"
     ],
     "correcta": 2,
     "explicacion": "describe el decaimiento estadístico",
     "explicacionOpciones": [
       "no es una reducción del 50 %",
       "es una longitud",
-      "describe el decaimiento estadístico"
+      "describe el decaimiento estadístico",
+      "corresponde a dos periodos de semidesintegración"
     ],
     "peso": 1,
     "fuente": "Práctica original",
@@ -826,14 +904,16 @@
     "opciones": [
       "50",
       "500",
-      "5000"
+      "5000",
+      "0,05"
     ],
     "correcta": 1,
     "explicacion": "un milisievert contiene mil microsieverts",
     "explicacionOpciones": [
       "falta un factor diez",
       "un milisievert contiene mil microsieverts",
-      "excede el valor por un factor diez"
+      "excede el valor por un factor diez",
+      "al pasar de mili a micro hay que multiplicar por mil"
     ],
     "peso": 1,
     "fuente": "Práctica original",
