@@ -29,15 +29,29 @@ assert.ok(run(`bank.every(q=>{
 })`))
 
 run("s=null;sub=0;mode=0;$('topic').value='';limit()")
-assert.equal(+el.num.max,336)
-for(const n of [1,5,10,20,30,50,100,336]){
+assert.equal(+el.num.max,392)
+for(const n of [1,5,10,20,30,50,100,392]){
  run("s=null;$('num').value="+n+";start({preventDefault(){}})")
  assert.equal(run("s.q.length"),n)
  assert.equal(run('new Set(s.q.map(q=>q.id)).size'),n)
 }
 run('s.a=s.q.map(q=>q.correcta);finish(false)')
 assert.equal(run('grade(log[0]).mark'),'10.00')
-assert.equal(JSON.parse(ctx.localStorage.lunaLogV5)[0].q.length,336)
+assert.equal(JSON.parse(ctx.localStorage.lunaLogV5)[0].q.length,392)
 run("$('topic').value='Endocrino';limit()")
 assert.equal(+el.num.max,24)
 console.log("Anatomía OK")
+
+assert.equal(bank.length,888)
+assert.equal(new Set(bank.map(q=>q.enunciado.toLowerCase().trim())).size,bank.length)
+for (const [i,n] of [56,112,80,76,196].entries()){
+ run("s=null;sub="+i+";mode=0;$('topic').value='';$('onlyNew').checked=true;limit()")
+ assert.equal(+el.num.max,n)
+ assert.ok(run("selection().every(q=>references[q.referencia][0]===sub)"))
+ run("choose(sub);config(0);$('num').value="+n+";start({preventDefault(){}})")
+ assert.equal(run("s.q.length"),n)
+ run("s.a=s.q.map(q=>q.correcta);finish(false)")
+ assert.equal(run("grade(log[0]).mark"),'10.00')
+}
+assert.equal(new Set(bank.filter(q=>q.id.startsWith('nr-')).map(q=>q.referencia)).size,22)
+console.log("Las 5 asignaturas y las 22 referencias están cubiertas")
