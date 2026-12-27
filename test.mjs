@@ -27,3 +27,17 @@ assert.ok(run(`bank.every(q=>{
  const updated=upgrade(original)
  return fourOptions([updated])&&original.opciones.every((v,i)=>updated.opciones[i]===v)
 })`))
+
+run("s=null;sub=0;mode=0;$('topic').value='';limit()")
+assert.equal(+el.num.max,336)
+for(const n of [1,5,10,20,30,50,100,336]){
+ run("s=null;$('num').value="+n+";start({preventDefault(){}})")
+ assert.equal(run("s.q.length"),n)
+ assert.equal(run('new Set(s.q.map(q=>q.id)).size'),n)
+}
+run('s.a=s.q.map(q=>q.correcta);finish(false)')
+assert.equal(run('grade(log[0]).mark'),'10.00')
+assert.equal(JSON.parse(ctx.localStorage.lunaLogV5)[0].q.length,336)
+run("$('topic').value='Endocrino';limit()")
+assert.equal(+el.num.max,24)
+console.log("Anatomía OK")
