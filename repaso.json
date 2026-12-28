@@ -1,0 +1,922 @@
+[
+ {
+  "id": "rep-1",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Localización y movimientos",
+  "fuente": "Localización y movimientos · diap. 9 · Manual ILERNA, pág. 17",
+  "enunciado": "En una reconstrucción se avanza desde los pies hacia la cabeza sin inclinar los cortes. ¿Qué plano se usa en cada nivel?",
+  "opciones": [
+   "Sagital",
+   "Oblicuo",
+   "Horizontal",
+   "Coronal"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Cada corte queda perpendicular al eje longitudinal y separa una parte superior de otra inferior",
+  "explicacionOpciones": [
+   "La opción correcta es «Horizontal». Cada corte queda perpendicular al eje longitudinal y separa una parte superior de otra inferior",
+   "La opción correcta es «Horizontal». Cada corte queda perpendicular al eje longitudinal y separa una parte superior de otra inferior",
+   "Cada corte queda perpendicular al eje longitudinal y separa una parte superior de otra inferior",
+   "La opción correcta es «Horizontal». Cada corte queda perpendicular al eje longitudinal y separa una parte superior de otra inferior"
+  ]
+ },
+ {
+  "id": "rep-2",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Localización y movimientos",
+  "fuente": "Localización y movimientos · diap. 19 · Manual ILERNA, pág. 20",
+  "enunciado": "Trazás un círculo amplio con la mano manteniendo fijo el tronco y el codo extendido. ¿Qué hace el hombro al combinar flexión, abducción, extensión y aducción?",
+  "opciones": [
+   "Rotación interna aislada",
+   "Oposición",
+   "Circunducción",
+   "Pronación"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "La circunducción combina esos cuatro movimientos y el brazo describe un cono",
+  "explicacionOpciones": [
+   "La opción correcta es «Circunducción». La circunducción combina esos cuatro movimientos y el brazo describe un cono",
+   "La opción correcta es «Circunducción». La circunducción combina esos cuatro movimientos y el brazo describe un cono",
+   "La circunducción combina esos cuatro movimientos y el brazo describe un cono",
+   "La opción correcta es «Circunducción». La circunducción combina esos cuatro movimientos y el brazo describe un cono"
+  ]
+ },
+ {
+  "id": "rep-3",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Localización y movimientos",
+  "fuente": "Localización y movimientos · diap. 19 · Manual ILERNA, pág. 20",
+  "enunciado": "Con el codo a 90° junto al cuerpo y la palma hacia el suelo, girás el antebrazo para recibir monedas. ¿Qué movimiento acabás de hacer?",
+  "opciones": [
+   "Supinación",
+   "Pronación",
+   "Abducción",
+   "Flexión del codo"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "La supinación orienta la palma hacia arriba con el codo flexionado. La pronación invierte el gesto",
+  "explicacionOpciones": [
+   "La supinación orienta la palma hacia arriba con el codo flexionado. La pronación invierte el gesto",
+   "La opción correcta es «Supinación». La supinación orienta la palma hacia arriba con el codo flexionado. La pronación invierte el gesto",
+   "La opción correcta es «Supinación». La supinación orienta la palma hacia arriba con el codo flexionado. La pronación invierte el gesto",
+   "La opción correcta es «Supinación». La supinación orienta la palma hacia arriba con el codo flexionado. La pronación invierte el gesto"
+  ]
+ },
+ {
+  "id": "rep-4",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Localización y movimientos",
+  "fuente": "Localización y movimientos · diap. 23 · Manual ILERNA, pág. 24",
+  "enunciado": "¿Qué propiedad del líquido de las serosas facilita que dos superficies se deslicen al respirar?",
+  "opciones": [
+   "Reduce la fricción",
+   "Mineraliza las superficies",
+   "Impide el desplazamiento del órgano",
+   "Fija las hojas entre sí"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "La película líquida lubrica las superficies en contacto y permite que se muevan con poco roce",
+  "explicacionOpciones": [
+   "La película líquida lubrica las superficies en contacto y permite que se muevan con poco roce",
+   "La opción correcta es «Reduce la fricción». La película líquida lubrica las superficies en contacto y permite que se muevan con poco roce",
+   "La opción correcta es «Reduce la fricción». La película líquida lubrica las superficies en contacto y permite que se muevan con poco roce",
+   "La opción correcta es «Reduce la fricción». La película líquida lubrica las superficies en contacto y permite que se muevan con poco roce"
+  ]
+ },
+ {
+  "id": "rep-5",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Técnicas de imagen",
+  "fuente": "Técnicas de imagen · diap. 9 · Manual ILERNA, pág. 44",
+  "enunciado": "Una ficha indica «de pie» y «posteroanterior». ¿Qué describe cada dato, en ese orden?",
+  "opciones": [
+   "Dos proyecciones",
+   "Posición y proyección",
+   "Proyección y posición",
+   "Dos posiciones"
+  ],
+  "correcta": 1,
+  "peso": 1,
+  "explicacion": "De pie indica la postura del paciente. Posteroanterior indica por dónde entra y sale el haz",
+  "explicacionOpciones": [
+   "La opción correcta es «Posición y proyección». De pie indica la postura del paciente. Posteroanterior indica por dónde entra y sale el haz",
+   "De pie indica la postura del paciente. Posteroanterior indica por dónde entra y sale el haz",
+   "La opción correcta es «Posición y proyección». De pie indica la postura del paciente. Posteroanterior indica por dónde entra y sale el haz",
+   "La opción correcta es «Posición y proyección». De pie indica la postura del paciente. Posteroanterior indica por dónde entra y sale el haz"
+  ]
+ },
+ {
+  "id": "rep-6",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Técnicas de imagen",
+  "fuente": "Técnicas de imagen · diap. 10 · Manual ILERNA, pág. 48",
+  "enunciado": "En un tránsito digestivo se ve avanzar una papilla radiopaca. ¿Qué componente permite distinguir el contorno de la luz intestinal?",
+  "opciones": [
+   "Microburbujas de gas",
+   "Sulfato de bario",
+   "Quelato de gadolinio",
+   "Suero fisiológico solo"
+  ],
+  "correcta": 1,
+  "peso": 1,
+  "explicacion": "El bario atenúa los rayos X y dibuja el interior del tubo digestivo al rellenarlo",
+  "explicacionOpciones": [
+   "La opción correcta es «Sulfato de bario». El bario atenúa los rayos X y dibuja el interior del tubo digestivo al rellenarlo",
+   "El bario atenúa los rayos X y dibuja el interior del tubo digestivo al rellenarlo",
+   "La opción correcta es «Sulfato de bario». El bario atenúa los rayos X y dibuja el interior del tubo digestivo al rellenarlo",
+   "La opción correcta es «Sulfato de bario». El bario atenúa los rayos X y dibuja el interior del tubo digestivo al rellenarlo"
+  ]
+ },
+ {
+  "id": "rep-7",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Técnicas de imagen",
+  "fuente": "Técnicas de imagen · diap. 17 · Manual ILERNA, pág. 299",
+  "enunciado": "En una ecografía con microburbujas intravenosas, ¿qué zona renal se realza al recibir el contraste por la sangre?",
+  "opciones": [
+   "Aire del intestino vecino",
+   "Parénquima perfundido",
+   "Interior de un cálculo",
+   "Orina ya almacenada en vejiga"
+  ],
+  "correcta": 1,
+  "peso": 1,
+  "explicacion": "Las microburbujas circulan por los vasos y realzan el tejido al que llega sangre",
+  "explicacionOpciones": [
+   "La opción correcta es «Parénquima perfundido». Las microburbujas circulan por los vasos y realzan el tejido al que llega sangre",
+   "Las microburbujas circulan por los vasos y realzan el tejido al que llega sangre",
+   "La opción correcta es «Parénquima perfundido». Las microburbujas circulan por los vasos y realzan el tejido al que llega sangre",
+   "La opción correcta es «Parénquima perfundido». Las microburbujas circulan por los vasos y realzan el tejido al que llega sangre"
+  ]
+ },
+ {
+  "id": "rep-8",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Técnicas de imagen",
+  "fuente": "Técnicas de imagen · diap. 21 · Manual ILERNA, pág. 53",
+  "enunciado": "En una misma secuencia de RM, un foco aparece más brillante que el tejido de referencia. ¿Qué término describe su señal?",
+  "opciones": [
+   "Radiolúcida",
+   "Hiperecogénica",
+   "Hiperintensa",
+   "Hipointensa"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "En RM se compara la intensidad de señal. El brillo mayor es hiperintensidad y la ecogenicidad corresponde al ultrasonido",
+  "explicacionOpciones": [
+   "La opción correcta es «Hiperintensa». En RM se compara la intensidad de señal. El brillo mayor es hiperintensidad y la ecogenicidad corresponde al ultrasonido",
+   "La opción correcta es «Hiperintensa». En RM se compara la intensidad de señal. El brillo mayor es hiperintensidad y la ecogenicidad corresponde al ultrasonido",
+   "En RM se compara la intensidad de señal. El brillo mayor es hiperintensidad y la ecogenicidad corresponde al ultrasonido",
+   "La opción correcta es «Hiperintensa». En RM se compara la intensidad de señal. El brillo mayor es hiperintensidad y la ecogenicidad corresponde al ultrasonido"
+  ]
+ },
+ {
+  "id": "rep-9",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Locomotor I",
+  "fuente": "Locomotor I · diap. 20 · Manual ILERNA, pág. 94",
+  "enunciado": "En una vista anterior del cráneo, ¿qué hueso par forma el relieve del pómulo junto al borde lateral de la órbita?",
+  "opciones": [
+   "Cigomático",
+   "Mandíbula",
+   "Vómer",
+   "Nasal"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "Los cigomáticos forman los pómulos a ambos lados de la cara y participan en las órbitas",
+  "explicacionOpciones": [
+   "Los cigomáticos forman los pómulos a ambos lados de la cara y participan en las órbitas",
+   "La opción correcta es «Cigomático». Los cigomáticos forman los pómulos a ambos lados de la cara y participan en las órbitas",
+   "La opción correcta es «Cigomático». Los cigomáticos forman los pómulos a ambos lados de la cara y participan en las órbitas",
+   "La opción correcta es «Cigomático». Los cigomáticos forman los pómulos a ambos lados de la cara y participan en las órbitas"
+  ]
+ },
+ {
+  "id": "rep-10",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Locomotor I",
+  "fuente": "Locomotor I · diap. 27 · Manual ILERNA, pág. 97",
+  "enunciado": "Si recorrés la bóveda desde la frente hacia atrás por la línea media, ¿qué sutura cruzás al dejar el frontal?",
+  "opciones": [
+   "Coronal",
+   "Metópica",
+   "Escamosa",
+   "Lambdoidea"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "La coronal marca el límite del frontal con los dos parietales. La lambdoidea queda hacia el occipital",
+  "explicacionOpciones": [
+   "La coronal marca el límite del frontal con los dos parietales. La lambdoidea queda hacia el occipital",
+   "La opción correcta es «Coronal». La coronal marca el límite del frontal con los dos parietales. La lambdoidea queda hacia el occipital",
+   "La opción correcta es «Coronal». La coronal marca el límite del frontal con los dos parietales. La lambdoidea queda hacia el occipital",
+   "La opción correcta es «Coronal». La coronal marca el límite del frontal con los dos parietales. La lambdoidea queda hacia el occipital"
+  ]
+ },
+ {
+  "id": "rep-11",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Locomotor I",
+  "fuente": "Locomotor I · diap. 27 · Manual ILERNA, pág. 98",
+  "enunciado": "¿Qué hueso queda inmediatamente por detrás de la sutura lambdoidea en un cráneo adulto?",
+  "opciones": [
+   "Occipital",
+   "Esfenoides",
+   "Etmoides",
+   "Frontal"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "La lambdoidea une los bordes posteriores de los parietales con el occipital",
+  "explicacionOpciones": [
+   "La lambdoidea une los bordes posteriores de los parietales con el occipital",
+   "La opción correcta es «Occipital». La lambdoidea une los bordes posteriores de los parietales con el occipital",
+   "La opción correcta es «Occipital». La lambdoidea une los bordes posteriores de los parietales con el occipital",
+   "La opción correcta es «Occipital». La lambdoidea une los bordes posteriores de los parietales con el occipital"
+  ]
+ },
+ {
+  "id": "rep-12",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Locomotor I",
+  "fuente": "Locomotor I · diap. 36 · Manual ILERNA, pág. 105",
+  "enunciado": "Para apreciar de frente una desviación escoliótica, ¿en qué plano valorarías la curva lateral de la columna?",
+  "opciones": [
+   "Parasagital",
+   "Sagital medio",
+   "Coronal",
+   "Horizontal"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "La desviación lateral se observa en el plano frontal. La escoliosis también puede incluir rotación vertebral",
+  "explicacionOpciones": [
+   "La opción correcta es «Coronal». La desviación lateral se observa en el plano frontal. La escoliosis también puede incluir rotación vertebral",
+   "La opción correcta es «Coronal». La desviación lateral se observa en el plano frontal. La escoliosis también puede incluir rotación vertebral",
+   "La desviación lateral se observa en el plano frontal. La escoliosis también puede incluir rotación vertebral",
+   "La opción correcta es «Coronal». La desviación lateral se observa en el plano frontal. La escoliosis también puede incluir rotación vertebral"
+  ]
+ },
+ {
+  "id": "rep-13",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Locomotor II",
+  "fuente": "Locomotor II · diap. 12 · Manual ILERNA, pág. 108",
+  "enunciado": "En posición anatómica, ¿cuál de los dos huesos del antebrazo queda del lado del pulgar?",
+  "opciones": [
+   "Húmero",
+   "Cúbito",
+   "Radio",
+   "Escafoides"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Con la palma hacia delante, el radio es lateral y el cúbito es medial. El escafoides pertenece al carpo",
+  "explicacionOpciones": [
+   "La opción correcta es «Radio». Con la palma hacia delante, el radio es lateral y el cúbito es medial. El escafoides pertenece al carpo",
+   "La opción correcta es «Radio». Con la palma hacia delante, el radio es lateral y el cúbito es medial. El escafoides pertenece al carpo",
+   "Con la palma hacia delante, el radio es lateral y el cúbito es medial. El escafoides pertenece al carpo",
+   "La opción correcta es «Radio». Con la palma hacia delante, el radio es lateral y el cúbito es medial. El escafoides pertenece al carpo"
+  ]
+ },
+ {
+  "id": "rep-14",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Locomotor II",
+  "fuente": "Locomotor II · diap. 16 · Manual ILERNA, pág. 110",
+  "enunciado": "En una imagen de pelvis, ¿qué hueso central queda entre los dos coxales e inmediatamente encima del cóccix?",
+  "opciones": [
+   "Sacro",
+   "Pubis",
+   "Quinta vértebra lumbar",
+   "Isquion"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "El sacro se ubica entre la columna lumbar y el cóccix y se articula a ambos lados con los coxales",
+  "explicacionOpciones": [
+   "El sacro se ubica entre la columna lumbar y el cóccix y se articula a ambos lados con los coxales",
+   "La opción correcta es «Sacro». El sacro se ubica entre la columna lumbar y el cóccix y se articula a ambos lados con los coxales",
+   "La opción correcta es «Sacro». El sacro se ubica entre la columna lumbar y el cóccix y se articula a ambos lados con los coxales",
+   "La opción correcta es «Sacro». El sacro se ubica entre la columna lumbar y el cóccix y se articula a ambos lados con los coxales"
+  ]
+ },
+ {
+  "id": "rep-15",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Locomotor II",
+  "fuente": "Locomotor II · diap. 19 · Manual ILERNA, pág. 111",
+  "enunciado": "Una imagen incluye la cabeza, el cuello y ambos trocánteres de un hueso largo. ¿Qué zona está centrada?",
+  "opciones": [
+   "Fémur proximal",
+   "Fémur distal",
+   "Tibia proximal",
+   "Húmero proximal"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "Los trocánteres mayor y menor son referencias del extremo del fémur próximo a la cadera",
+  "explicacionOpciones": [
+   "Los trocánteres mayor y menor son referencias del extremo del fémur próximo a la cadera",
+   "La opción correcta es «Fémur proximal». Los trocánteres mayor y menor son referencias del extremo del fémur próximo a la cadera",
+   "La opción correcta es «Fémur proximal». Los trocánteres mayor y menor son referencias del extremo del fémur próximo a la cadera",
+   "La opción correcta es «Fémur proximal». Los trocánteres mayor y menor son referencias del extremo del fémur próximo a la cadera"
+  ]
+ },
+ {
+  "id": "rep-16",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Locomotor II",
+  "fuente": "Locomotor II · diap. 23 · Manual ILERNA, pág. 112",
+  "enunciado": "¿Qué hueso cercano a la rodilla queda fuera de las articulaciones femorotibial y femoropatelar?",
+  "opciones": [
+   "Fémur",
+   "Rótula",
+   "Tibia",
+   "Peroné"
+  ],
+  "correcta": 3,
+  "peso": 1,
+  "explicacion": "El peroné se une a la tibia en una articulación propia. Los otros tres huesos forman las dos articulaciones citadas",
+  "explicacionOpciones": [
+   "La opción correcta es «Peroné». El peroné se une a la tibia en una articulación propia. Los otros tres huesos forman las dos articulaciones citadas",
+   "La opción correcta es «Peroné». El peroné se une a la tibia en una articulación propia. Los otros tres huesos forman las dos articulaciones citadas",
+   "La opción correcta es «Peroné». El peroné se une a la tibia en una articulación propia. Los otros tres huesos forman las dos articulaciones citadas",
+   "El peroné se une a la tibia en una articulación propia. Los otros tres huesos forman las dos articulaciones citadas"
+  ]
+ },
+ {
+  "id": "rep-17",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Sistema nervioso y sentidos",
+  "fuente": "Sistema nervioso y sentidos · diap. 12 · Manual ILERNA, pág. 142",
+  "enunciado": "Una muestra de líquido cefalorraquídeo procede del espacio entre aracnoides y piamadre. ¿Cómo se llama ese espacio?",
+  "opciones": [
+   "Epidural",
+   "Subaracnoideo",
+   "Intravascular",
+   "Subdural"
+  ],
+  "correcta": 1,
+  "peso": 1,
+  "explicacion": "El espacio subaracnoideo contiene líquido cefalorraquídeo y se sitúa por debajo de la aracnoides",
+  "explicacionOpciones": [
+   "La opción correcta es «Subaracnoideo». El espacio subaracnoideo contiene líquido cefalorraquídeo y se sitúa por debajo de la aracnoides",
+   "El espacio subaracnoideo contiene líquido cefalorraquídeo y se sitúa por debajo de la aracnoides",
+   "La opción correcta es «Subaracnoideo». El espacio subaracnoideo contiene líquido cefalorraquídeo y se sitúa por debajo de la aracnoides",
+   "La opción correcta es «Subaracnoideo». El espacio subaracnoideo contiene líquido cefalorraquídeo y se sitúa por debajo de la aracnoides"
+  ]
+ },
+ {
+  "id": "rep-18",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Sistema nervioso y sentidos",
+  "fuente": "Sistema nervioso y sentidos · diap. 14 · Manual ILERNA, pág. 149",
+  "enunciado": "Al pasar del giro precentral al poscentral por encima de la cisura lateral, ¿de qué lóbulo a qué lóbulo pasás?",
+  "opciones": [
+   "Temporal a frontal",
+   "Occipital a temporal",
+   "Frontal a parietal",
+   "Parietal a occipital"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "El surco central separa el giro motor precentral del frontal y el giro sensitivo poscentral del parietal",
+  "explicacionOpciones": [
+   "La opción correcta es «Frontal a parietal». El surco central separa el giro motor precentral del frontal y el giro sensitivo poscentral del parietal",
+   "La opción correcta es «Frontal a parietal». El surco central separa el giro motor precentral del frontal y el giro sensitivo poscentral del parietal",
+   "El surco central separa el giro motor precentral del frontal y el giro sensitivo poscentral del parietal",
+   "La opción correcta es «Frontal a parietal». El surco central separa el giro motor precentral del frontal y el giro sensitivo poscentral del parietal"
+  ]
+ },
+ {
+  "id": "rep-19",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Sistema nervioso y sentidos",
+  "fuente": "Sistema nervioso y sentidos · diap. 30 · Manual ILERNA, pág. 165",
+  "enunciado": "¿Qué cavidades óseas pares del cráneo habría que incluir para comparar la posición de ambos globos oculares?",
+  "opciones": [
+   "Órbitas",
+   "Senos maxilares",
+   "Cajas timpánicas",
+   "Fosas nasales"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "Las órbitas alojan los ojos y sus estructuras anexas. Las cajas timpánicas corresponden al oído medio",
+  "explicacionOpciones": [
+   "Las órbitas alojan los ojos y sus estructuras anexas. Las cajas timpánicas corresponden al oído medio",
+   "La opción correcta es «Órbitas». Las órbitas alojan los ojos y sus estructuras anexas. Las cajas timpánicas corresponden al oído medio",
+   "La opción correcta es «Órbitas». Las órbitas alojan los ojos y sus estructuras anexas. Las cajas timpánicas corresponden al oído medio",
+   "La opción correcta es «Órbitas». Las órbitas alojan los ojos y sus estructuras anexas. Las cajas timpánicas corresponden al oído medio"
+  ]
+ },
+ {
+  "id": "rep-20",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Sistema nervioso y sentidos",
+  "fuente": "Sistema nervioso y sentidos · diap. 31 · Manual ILERNA, pág. 168",
+  "enunciado": "¿Qué estructura se alcanza al recorrer el conducto auditivo externo desde el pabellón hasta su límite profundo?",
+  "opciones": [
+   "Ventana oval",
+   "Trompa auditiva",
+   "Cóclea",
+   "Membrana timpánica"
+  ],
+  "correcta": 3,
+  "peso": 1,
+  "explicacion": "El tímpano constituye el límite con el oído medio. La ventana oval comunica el oído medio con el interno",
+  "explicacionOpciones": [
+   "La opción correcta es «Membrana timpánica». El tímpano constituye el límite con el oído medio. La ventana oval comunica el oído medio con el interno",
+   "La opción correcta es «Membrana timpánica». El tímpano constituye el límite con el oído medio. La ventana oval comunica el oído medio con el interno",
+   "La opción correcta es «Membrana timpánica». El tímpano constituye el límite con el oído medio. La ventana oval comunica el oído medio con el interno",
+   "El tímpano constituye el límite con el oído medio. La ventana oval comunica el oído medio con el interno"
+  ]
+ },
+ {
+  "id": "rep-21",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Cardiocirculatorio",
+  "fuente": "Cardiocirculatorio · diap. 6 · Manual ILERNA, pág. 210",
+  "enunciado": "¿Qué arteria del lado izquierdo nace del arco aórtico y conduce sangre hacia el miembro superior izquierdo?",
+  "opciones": [
+   "Subclavia izquierda",
+   "Carótida común izquierda",
+   "Coronaria izquierda",
+   "Pulmonar izquierda"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "La subclavia irriga el miembro superior y continúa como axilar. La carótida se dirige al cuello y la cabeza",
+  "explicacionOpciones": [
+   "La subclavia irriga el miembro superior y continúa como axilar. La carótida se dirige al cuello y la cabeza",
+   "La opción correcta es «Subclavia izquierda». La subclavia irriga el miembro superior y continúa como axilar. La carótida se dirige al cuello y la cabeza",
+   "La opción correcta es «Subclavia izquierda». La subclavia irriga el miembro superior y continúa como axilar. La carótida se dirige al cuello y la cabeza",
+   "La opción correcta es «Subclavia izquierda». La subclavia irriga el miembro superior y continúa como axilar. La carótida se dirige al cuello y la cabeza"
+  ]
+ },
+ {
+  "id": "rep-22",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Cardiocirculatorio",
+  "fuente": "Cardiocirculatorio · diap. 7 · Manual ILERNA, pág. 211",
+  "enunciado": "Una vez oxigenada en los pulmones, ¿cuál es la primera cavidad cardíaca a la que vuelve la sangre?",
+  "opciones": [
+   "Aurícula derecha",
+   "Ventrículo izquierdo",
+   "Aurícula izquierda",
+   "Ventrículo derecho"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Las venas pulmonares desembocan en la aurícula izquierda. Después, la sangre atraviesa la mitral",
+  "explicacionOpciones": [
+   "La opción correcta es «Aurícula izquierda». Las venas pulmonares desembocan en la aurícula izquierda. Después, la sangre atraviesa la mitral",
+   "La opción correcta es «Aurícula izquierda». Las venas pulmonares desembocan en la aurícula izquierda. Después, la sangre atraviesa la mitral",
+   "Las venas pulmonares desembocan en la aurícula izquierda. Después, la sangre atraviesa la mitral",
+   "La opción correcta es «Aurícula izquierda». Las venas pulmonares desembocan en la aurícula izquierda. Después, la sangre atraviesa la mitral"
+  ]
+ },
+ {
+  "id": "rep-23",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Cardiocirculatorio",
+  "fuente": "Cardiocirculatorio · diap. 11 · Manual ILERNA, pág. 195",
+  "enunciado": "En una secuencia cardíaca se ve aumentar el volumen ventricular mientras entra sangre desde las aurículas. ¿Qué fase se observa?",
+  "opciones": [
+   "Contracción isovolumétrica",
+   "Llenado diastólico",
+   "Relajación isovolumétrica",
+   "Eyección sistólica"
+  ],
+  "correcta": 1,
+  "peso": 1,
+  "explicacion": "Durante el llenado diastólico las válvulas auriculoventriculares están abiertas. En las fases isovolumétricas no cambia el volumen",
+  "explicacionOpciones": [
+   "La opción correcta es «Llenado diastólico». Durante el llenado diastólico las válvulas auriculoventriculares están abiertas. En las fases isovolumétricas no cambia el volumen",
+   "Durante el llenado diastólico las válvulas auriculoventriculares están abiertas. En las fases isovolumétricas no cambia el volumen",
+   "La opción correcta es «Llenado diastólico». Durante el llenado diastólico las válvulas auriculoventriculares están abiertas. En las fases isovolumétricas no cambia el volumen",
+   "La opción correcta es «Llenado diastólico». Durante el llenado diastólico las válvulas auriculoventriculares están abiertas. En las fases isovolumétricas no cambia el volumen"
+  ]
+ },
+ {
+  "id": "rep-24",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Cardiocirculatorio",
+  "fuente": "Cardiocirculatorio · diap. 19 · Manual ILERNA, pág. 206",
+  "enunciado": "¿Qué tres subdivisiones completan el mediastino inferior según el esquema anatómico clásico?",
+  "opciones": [
+   "Superior, medio e inferior",
+   "Derecho, central e izquierdo",
+   "Anterior, medio y posterior",
+   "Pleural, pulmonar y vertebral"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Primero se distingue el mediastino superior del inferior. Solo este último se subdivide en anterior, medio y posterior",
+  "explicacionOpciones": [
+   "La opción correcta es «Anterior, medio y posterior». Primero se distingue el mediastino superior del inferior. Solo este último se subdivide en anterior, medio y posterior",
+   "La opción correcta es «Anterior, medio y posterior». Primero se distingue el mediastino superior del inferior. Solo este último se subdivide en anterior, medio y posterior",
+   "Primero se distingue el mediastino superior del inferior. Solo este último se subdivide en anterior, medio y posterior",
+   "La opción correcta es «Anterior, medio y posterior». Primero se distingue el mediastino superior del inferior. Solo este último se subdivide en anterior, medio y posterior"
+  ]
+ },
+ {
+  "id": "rep-25",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Respiratorio y digestivo I",
+  "fuente": "Respiratorio y digestivo I · diap. 12 · Manual ILERNA, pág. 222",
+  "enunciado": "Si seguís el aire desde un bronquiolo respiratorio hacia un saco alveolar, ¿por qué estructura pasa antes de alcanzar el saco?",
+  "opciones": [
+   "Bronquio lobar",
+   "Bronquio principal",
+   "Tráquea",
+   "Conducto alveolar"
+  ],
+  "correcta": 3,
+  "peso": 1,
+  "explicacion": "Los conductos alveolares llevan a los sacos alveolares. Los bronquios y la tráquea quedan más arriba en la vía aérea",
+  "explicacionOpciones": [
+   "La opción correcta es «Conducto alveolar». Los conductos alveolares llevan a los sacos alveolares. Los bronquios y la tráquea quedan más arriba en la vía aérea",
+   "La opción correcta es «Conducto alveolar». Los conductos alveolares llevan a los sacos alveolares. Los bronquios y la tráquea quedan más arriba en la vía aérea",
+   "La opción correcta es «Conducto alveolar». Los conductos alveolares llevan a los sacos alveolares. Los bronquios y la tráquea quedan más arriba en la vía aérea",
+   "Los conductos alveolares llevan a los sacos alveolares. Los bronquios y la tráquea quedan más arriba en la vía aérea"
+  ]
+ },
+ {
+  "id": "rep-26",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Respiratorio y digestivo I",
+  "fuente": "Respiratorio y digestivo I · diap. 13 · Manual ILERNA, pág. 224",
+  "enunciado": "En una TC se identifica la zona de la cara medial pulmonar donde coinciden bronquios y vasos. ¿Qué referencia se está viendo?",
+  "opciones": [
+   "Hilio",
+   "Base diafragmática",
+   "Cisura horizontal",
+   "Vértice"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "El hilio es la zona de paso de los elementos de la raíz pulmonar, mientras que las cisuras separan lóbulos",
+  "explicacionOpciones": [
+   "El hilio es la zona de paso de los elementos de la raíz pulmonar, mientras que las cisuras separan lóbulos",
+   "La opción correcta es «Hilio». El hilio es la zona de paso de los elementos de la raíz pulmonar, mientras que las cisuras separan lóbulos",
+   "La opción correcta es «Hilio». El hilio es la zona de paso de los elementos de la raíz pulmonar, mientras que las cisuras separan lóbulos",
+   "La opción correcta es «Hilio». El hilio es la zona de paso de los elementos de la raíz pulmonar, mientras que las cisuras separan lóbulos"
+  ]
+ },
+ {
+  "id": "rep-27",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Respiratorio y digestivo I",
+  "fuente": "Respiratorio y digestivo I · diap. 13 · Manual ILERNA, pág. 223",
+  "enunciado": "En una reconstrucción de ambos pulmones con anatomía habitual, ¿cuántas cisuras principales y lóbulos hay en total?",
+  "opciones": [
+   "2 cisuras y 5 lóbulos",
+   "3 cisuras y 4 lóbulos",
+   "4 cisuras y 6 lóbulos",
+   "3 cisuras y 5 lóbulos"
+  ],
+  "correcta": 3,
+  "peso": 1,
+  "explicacion": "El pulmón derecho aporta dos cisuras y tres lóbulos. El izquierdo aporta una cisura y dos lóbulos",
+  "explicacionOpciones": [
+   "La opción correcta es «3 cisuras y 5 lóbulos». El pulmón derecho aporta dos cisuras y tres lóbulos. El izquierdo aporta una cisura y dos lóbulos",
+   "La opción correcta es «3 cisuras y 5 lóbulos». El pulmón derecho aporta dos cisuras y tres lóbulos. El izquierdo aporta una cisura y dos lóbulos",
+   "La opción correcta es «3 cisuras y 5 lóbulos». El pulmón derecho aporta dos cisuras y tres lóbulos. El izquierdo aporta una cisura y dos lóbulos",
+   "El pulmón derecho aporta dos cisuras y tres lóbulos. El izquierdo aporta una cisura y dos lóbulos"
+  ]
+ },
+ {
+  "id": "rep-28",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Respiratorio y digestivo I",
+  "fuente": "Respiratorio y digestivo I · diap. 26 · Manual ILERNA, pág. 245",
+  "enunciado": "Al recorrer con la lengua el techo de la boca desde los incisivos hacia la úvula, ¿qué regiones se tocan en orden?",
+  "opciones": [
+   "Paladar duro y después blando",
+   "Suelo oral y después paladar duro",
+   "Paladar blando y después duro",
+   "Paladar blando y después suelo oral"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "El paladar duro ocupa la porción anterior ósea y el blando continúa hacia atrás",
+  "explicacionOpciones": [
+   "El paladar duro ocupa la porción anterior ósea y el blando continúa hacia atrás",
+   "La opción correcta es «Paladar duro y después blando». El paladar duro ocupa la porción anterior ósea y el blando continúa hacia atrás",
+   "La opción correcta es «Paladar duro y después blando». El paladar duro ocupa la porción anterior ósea y el blando continúa hacia atrás",
+   "La opción correcta es «Paladar duro y después blando». El paladar duro ocupa la porción anterior ósea y el blando continúa hacia atrás"
+  ]
+ },
+ {
+  "id": "rep-29",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Digestivo II y urinario",
+  "fuente": "Digestivo II y urinario · diap. 6 · Manual ILERNA, pág. 257",
+  "enunciado": "¿Qué entrada anatómica se atraviesa al pasar del esófago al estómago antes de alcanzar el cuerpo gástrico?",
+  "opciones": [
+   "Cardias",
+   "Antro pilórico",
+   "Bulbo duodenal",
+   "Píloro"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "El cardias corresponde a la entrada desde el esófago. El píloro se sitúa en la salida hacia el duodeno",
+  "explicacionOpciones": [
+   "El cardias corresponde a la entrada desde el esófago. El píloro se sitúa en la salida hacia el duodeno",
+   "La opción correcta es «Cardias». El cardias corresponde a la entrada desde el esófago. El píloro se sitúa en la salida hacia el duodeno",
+   "La opción correcta es «Cardias». El cardias corresponde a la entrada desde el esófago. El píloro se sitúa en la salida hacia el duodeno",
+   "La opción correcta es «Cardias». El cardias corresponde a la entrada desde el esófago. El píloro se sitúa en la salida hacia el duodeno"
+  ]
+ },
+ {
+  "id": "rep-30",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Digestivo II y urinario",
+  "fuente": "Digestivo II y urinario · diap. 14 · Manual ILERNA, pág. 273",
+  "enunciado": "Tras la absorción intestinal, ¿qué vaso lleva al hígado la sangre procedente de las venas mesentéricas?",
+  "opciones": [
+   "Vena porta hepática",
+   "Vena cava inferior",
+   "Arteria hepática propia",
+   "Vena hepática derecha"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "La porta recoge el drenaje venoso digestivo y lo conduce al hígado. Las venas hepáticas llevan sangre fuera del hígado",
+  "explicacionOpciones": [
+   "La porta recoge el drenaje venoso digestivo y lo conduce al hígado. Las venas hepáticas llevan sangre fuera del hígado",
+   "La opción correcta es «Vena porta hepática». La porta recoge el drenaje venoso digestivo y lo conduce al hígado. Las venas hepáticas llevan sangre fuera del hígado",
+   "La opción correcta es «Vena porta hepática». La porta recoge el drenaje venoso digestivo y lo conduce al hígado. Las venas hepáticas llevan sangre fuera del hígado",
+   "La opción correcta es «Vena porta hepática». La porta recoge el drenaje venoso digestivo y lo conduce al hígado. Las venas hepáticas llevan sangre fuera del hígado"
+  ]
+ },
+ {
+  "id": "rep-31",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Digestivo II y urinario",
+  "fuente": "Digestivo II y urinario · diap. 31 · Manual ILERNA, pág. 289",
+  "enunciado": "En un corte renal se distinguen estructuras triangulares con el vértice orientado al seno renal. ¿En qué región están sus cuerpos?",
+  "opciones": [
+   "Pelvis renal",
+   "Corteza superficial",
+   "Médula",
+   "Cápsula fibrosa"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Las pirámides constituyen la médula. Sus vértices forman papilas que vierten la orina en los cálices menores",
+  "explicacionOpciones": [
+   "La opción correcta es «Médula». Las pirámides constituyen la médula. Sus vértices forman papilas que vierten la orina en los cálices menores",
+   "La opción correcta es «Médula». Las pirámides constituyen la médula. Sus vértices forman papilas que vierten la orina en los cálices menores",
+   "Las pirámides constituyen la médula. Sus vértices forman papilas que vierten la orina en los cálices menores",
+   "La opción correcta es «Médula». Las pirámides constituyen la médula. Sus vértices forman papilas que vierten la orina en los cálices menores"
+  ]
+ },
+ {
+  "id": "rep-32",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Digestivo II y urinario",
+  "fuente": "Digestivo II y urinario · diap. 31 · Manual ILERNA, pág. 292",
+  "enunciado": "¿Qué recorrido sigue la orina desde un cáliz menor hasta llegar al uréter?",
+  "opciones": [
+   "Cáliz mayor y pelvis renal",
+   "Pelvis renal y cáliz mayor",
+   "Pelvis renal y uretra",
+   "Corteza y cápsula"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "Los cálices menores confluyen en mayores, que drenan en la pelvis. Esta se continúa con el uréter",
+  "explicacionOpciones": [
+   "Los cálices menores confluyen en mayores, que drenan en la pelvis. Esta se continúa con el uréter",
+   "La opción correcta es «Cáliz mayor y pelvis renal». Los cálices menores confluyen en mayores, que drenan en la pelvis. Esta se continúa con el uréter",
+   "La opción correcta es «Cáliz mayor y pelvis renal». Los cálices menores confluyen en mayores, que drenan en la pelvis. Esta se continúa con el uréter",
+   "La opción correcta es «Cáliz mayor y pelvis renal». Los cálices menores confluyen en mayores, que drenan en la pelvis. Esta se continúa con el uréter"
+  ]
+ },
+ {
+  "id": "rep-33",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Endocrino y genital",
+  "fuente": "Endocrino y genital · diap. 6 · Manual ILERNA, pág. 179",
+  "enunciado": "En una ecografía cervical se ve una banda de tejido tiroideo que comunica ambos lóbulos por delante de la tráquea. ¿Qué es?",
+  "opciones": [
+   "Silla turca",
+   "Istmo",
+   "Corteza suprarrenal",
+   "Hilio"
+  ],
+  "correcta": 1,
+  "peso": 1,
+  "explicacion": "El istmo es el puente central de la tiroides. La silla turca se encuentra en la base craneal",
+  "explicacionOpciones": [
+   "La opción correcta es «Istmo». El istmo es el puente central de la tiroides. La silla turca se encuentra en la base craneal",
+   "El istmo es el puente central de la tiroides. La silla turca se encuentra en la base craneal",
+   "La opción correcta es «Istmo». El istmo es el puente central de la tiroides. La silla turca se encuentra en la base craneal",
+   "La opción correcta es «Istmo». El istmo es el puente central de la tiroides. La silla turca se encuentra en la base craneal"
+  ]
+ },
+ {
+  "id": "rep-34",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Endocrino y genital",
+  "fuente": "Endocrino y genital · diap. 7 · Manual ILERNA, pág. 179",
+  "enunciado": "¿Qué hormona relacionarías con las pequeñas glándulas posteriores a la tiroides y la regulación simultánea del calcio y del fosfato?",
+  "opciones": [
+   "TSH",
+   "T4",
+   "PTH",
+   "Insulina"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Las paratiroides producen PTH. La TSH procede de la hipófisis, la T4 de la tiroides y la insulina del páncreas",
+  "explicacionOpciones": [
+   "La opción correcta es «PTH». Las paratiroides producen PTH. La TSH procede de la hipófisis, la T4 de la tiroides y la insulina del páncreas",
+   "La opción correcta es «PTH». Las paratiroides producen PTH. La TSH procede de la hipófisis, la T4 de la tiroides y la insulina del páncreas",
+   "Las paratiroides producen PTH. La TSH procede de la hipófisis, la T4 de la tiroides y la insulina del páncreas",
+   "La opción correcta es «PTH». Las paratiroides producen PTH. La TSH procede de la hipófisis, la T4 de la tiroides y la insulina del páncreas"
+  ]
+ },
+ {
+  "id": "rep-35",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Endocrino y genital",
+  "fuente": "Endocrino y genital · diap. 22 · Manual ILERNA, pág. 303",
+  "enunciado": "Si en una ecografía se distinguen folículos alrededor de la zona central de un ovario, ¿qué región contiene esos folículos?",
+  "opciones": [
+   "Endometrio",
+   "Médula ovárica",
+   "Corteza ovárica",
+   "Infundíbulo tubárico"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Los folículos se alojan en la corteza. La médula central contiene sobre todo vasos y tejido conjuntivo",
+  "explicacionOpciones": [
+   "La opción correcta es «Corteza ovárica». Los folículos se alojan en la corteza. La médula central contiene sobre todo vasos y tejido conjuntivo",
+   "La opción correcta es «Corteza ovárica». Los folículos se alojan en la corteza. La médula central contiene sobre todo vasos y tejido conjuntivo",
+   "Los folículos se alojan en la corteza. La médula central contiene sobre todo vasos y tejido conjuntivo",
+   "La opción correcta es «Corteza ovárica». Los folículos se alojan en la corteza. La médula central contiene sobre todo vasos y tejido conjuntivo"
+  ]
+ },
+ {
+  "id": "rep-36",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Endocrino y genital",
+  "fuente": "Endocrino y genital · diap. 32 · Manual ILERNA, pág. 313",
+  "enunciado": "En un corte transversal del pene, ¿qué estructura rodea la uretra y cuáles se sitúan por encima de ella, hacia el dorso?",
+  "opciones": [
+   "Dos esponjosos y un cavernoso",
+   "Dos cavernosos y un esponjoso",
+   "Un cavernoso y dos esponjosos",
+   "Un cuerpo esponjoso y dos cavernosos"
+  ],
+  "correcta": 3,
+  "peso": 1,
+  "explicacion": "La uretra discurre por el cuerpo esponjoso ventral y los dos cuerpos cavernosos se sitúan dorsalmente",
+  "explicacionOpciones": [
+   "La opción correcta es «Un cuerpo esponjoso y dos cavernosos». La uretra discurre por el cuerpo esponjoso ventral y los dos cuerpos cavernosos se sitúan dorsalmente",
+   "La opción correcta es «Un cuerpo esponjoso y dos cavernosos». La uretra discurre por el cuerpo esponjoso ventral y los dos cuerpos cavernosos se sitúan dorsalmente",
+   "La opción correcta es «Un cuerpo esponjoso y dos cavernosos». La uretra discurre por el cuerpo esponjoso ventral y los dos cuerpos cavernosos se sitúan dorsalmente",
+   "La uretra discurre por el cuerpo esponjoso ventral y los dos cuerpos cavernosos se sitúan dorsalmente"
+  ]
+ },
+ {
+  "id": "rep-37",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Endocrino y genital",
+  "fuente": "Endocrino y genital · diap. 34 · Manual ILERNA, pág. 320",
+  "enunciado": "¿Qué estructuras reciben la leche de las unidades secretoras de la mama y la conducen hacia el pezón?",
+  "opciones": [
+   "Conductos galactóforos",
+   "Ligamentos suspensorios",
+   "Vasos linfáticos",
+   "Glándulas de Montgomery"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "Los conductos galactóforos o lactíferos drenan la secreción glandular. Los ligamentos proporcionan sostén",
+  "explicacionOpciones": [
+   "Los conductos galactóforos o lactíferos drenan la secreción glandular. Los ligamentos proporcionan sostén",
+   "La opción correcta es «Conductos galactóforos». Los conductos galactóforos o lactíferos drenan la secreción glandular. Los ligamentos proporcionan sostén",
+   "La opción correcta es «Conductos galactóforos». Los conductos galactóforos o lactíferos drenan la secreción glandular. Los ligamentos proporcionan sostén",
+   "La opción correcta es «Conductos galactóforos». Los conductos galactóforos o lactíferos drenan la secreción glandular. Los ligamentos proporcionan sostén"
+  ]
+ },
+ {
+  "id": "rep-38",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Repaso 2",
+  "fuente": "Repaso 2 · diap. 67 · Manual ILERNA, pág. 179",
+  "enunciado": "¿Qué pareja de células pancreáticas y hormonas está correctamente asociada en ambos casos?",
+  "opciones": [
+   "Alfa con glucagón y beta con insulina",
+   "Alfa con insulina y beta con glucagón",
+   "Delta con insulina y alfa con somatostatina",
+   "Beta con somatostatina y delta con glucagón"
+  ],
+  "correcta": 0,
+  "peso": 1,
+  "explicacion": "Las células alfa producen glucagón, las beta insulina y las delta somatostatina",
+  "explicacionOpciones": [
+   "Las células alfa producen glucagón, las beta insulina y las delta somatostatina",
+   "La opción correcta es «Alfa con glucagón y beta con insulina». Las células alfa producen glucagón, las beta insulina y las delta somatostatina",
+   "La opción correcta es «Alfa con glucagón y beta con insulina». Las células alfa producen glucagón, las beta insulina y las delta somatostatina",
+   "La opción correcta es «Alfa con glucagón y beta con insulina». Las células alfa producen glucagón, las beta insulina y las delta somatostatina"
+  ]
+ },
+ {
+  "id": "rep-39",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Repaso 2",
+  "fuente": "Repaso 2 · diap. 80 · Manual ILERNA, pág. 247",
+  "enunciado": "¿Cuántas piezas adicionales tiene una dentición permanente completa, contando terceros molares, respecto de una temporal completa?",
+  "opciones": [
+   "8",
+   "10",
+   "12",
+   "16"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Se restan las 20 piezas temporales de las 32 permanentes. La diferencia es de 12",
+  "explicacionOpciones": [
+   "La opción correcta es «12». Se restan las 20 piezas temporales de las 32 permanentes. La diferencia es de 12",
+   "La opción correcta es «12». Se restan las 20 piezas temporales de las 32 permanentes. La diferencia es de 12",
+   "Se restan las 20 piezas temporales de las 32 permanentes. La diferencia es de 12",
+   "La opción correcta es «12». Se restan las 20 piezas temporales de las 32 permanentes. La diferencia es de 12"
+  ]
+ },
+ {
+  "id": "rep-40",
+  "asignatura": 0,
+  "tema": "Repaso general",
+  "grupo": "Repaso 2",
+  "fuente": "Repaso 2 · diap. 86 · Manual ILERNA, pág. 292-293",
+  "enunciado": "Un esquema muestra dos conductos que llegan a la vejiga y uno que sale de ella. ¿Qué nombres corresponden a la entrada y a la salida?",
+  "opciones": [
+   "Cálices y pelvis renal",
+   "Pelvis renal y uréteres",
+   "Uréteres y uretra",
+   "Uretra y uréteres"
+  ],
+  "correcta": 2,
+  "peso": 1,
+  "explicacion": "Los dos uréteres desembocan en la vejiga y la uretra lleva la orina desde la vejiga al exterior",
+  "explicacionOpciones": [
+   "La opción correcta es «Uréteres y uretra». Los dos uréteres desembocan en la vejiga y la uretra lleva la orina desde la vejiga al exterior",
+   "La opción correcta es «Uréteres y uretra». Los dos uréteres desembocan en la vejiga y la uretra lleva la orina desde la vejiga al exterior",
+   "Los dos uréteres desembocan en la vejiga y la uretra lleva la orina desde la vejiga al exterior",
+   "La opción correcta es «Uréteres y uretra». Los dos uréteres desembocan en la vejiga y la uretra lleva la orina desde la vejiga al exterior"
+  ]
+ }
+]
