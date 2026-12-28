@@ -1,7 +1,7 @@
 import vm from 'node:vm'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
-const bank=JSON.parse(fs.readFileSync('preguntas.json'))
+const bank=JSON.parse(fs.readFileSync('preguntas.json')).concat(JSON.parse(fs.readFileSync('ilerna.json')))
 assert.equal(new Set(bank.map(q=>q.id)).size,bank.length)
 for(const q of bank){assert.equal(q.opciones.length,4);assert.equal(new Set(q.opciones).size,4);assert.equal(q.explicacionOpciones[q.correcta],q.explicacion);assert.ok(q.opciones[q.correcta]);assert.equal(q.explicacionOpciones.length,q.opciones.length)}
 const el={},ctx={document:{getElementById:id=>el[id]??={},addEventListener(){}},window:{addEventListener(){}},performance,localStorage:{},setInterval(){},scrollTo(){},bankInput:bank}
@@ -29,25 +29,25 @@ assert.ok(run(`bank.every(q=>{
 })`))
 
 run("s=null;sub=0;mode=0;$('topic').value='';limit()")
-assert.equal(+el.num.max,392)
-for(const n of [1,5,10,20,30,50,100,392]){
+assert.equal(+el.num.max,572)
+for(const n of [1,5,10,20,30,50,100,572]){
  run("s=null;$('num').value="+n+";start({preventDefault(){}})")
  assert.equal(run("s.q.length"),n)
  assert.equal(run('new Set(s.q.map(q=>q.id)).size'),n)
 }
 run('s.a=s.q.map(q=>q.correcta);finish(false)')
 assert.equal(run('grade(log[0]).mark'),'10.00')
-assert.equal(JSON.parse(ctx.localStorage.lunaLogV5)[0].q.length,392)
+assert.equal(JSON.parse(ctx.localStorage.lunaLogV5)[0].q.length,572)
 run("$('topic').value='Endocrino';limit()")
 assert.equal(+el.num.max,24)
 console.log("Anatomía OK")
 
-assert.equal(bank.length,888)
+assert.equal(bank.length,1068)
 assert.equal(new Set(bank.map(q=>q.enunciado.toLowerCase().trim())).size,bank.length)
-for (const [i,n] of [56,112,80,76,196].entries()){
+for (const [i,n] of [180,112,80,76,196].entries()){
  run("s=null;sub="+i+";mode=0;$('topic').value='';$('onlyNew').checked=true;limit()")
  assert.equal(+el.num.max,n)
- assert.ok(run("selection().every(q=>references[q.referencia][0]===sub)"))
+ assert.ok(run("selection().every(q=>sub===0?!!q.grupo:references[q.referencia][0]===sub)"))
  run("choose(sub);config(0);$('num').value="+n+";start({preventDefault(){}})")
  assert.equal(run("s.q.length"),n)
  run("s.a=s.q.map(q=>q.correcta);finish(false)")
@@ -63,3 +63,14 @@ for(const [g,r,expected] of [
  [{ok:1,mark:10},{q:[1]},'perfect'],[{mark:6},{cut:5},'pass'],[{mark:4,bad:2,blank:1},{cut:5},'practice'],[{mark:2},{auto:true},'timeout'],[{mark:1,blank:4,bad:1},{cut:5},'blank']
 ])assert.equal(run('mood('+JSON.stringify(r)+','+JSON.stringify(g)+')'),expected)
 console.log("8 postales, 30 frases y 100 cambios sin repetir")
+
+for(const [i,n,size] of [[0,60,6],[1,120,10]]){
+ run('s=null;choose(0);openBank('+i+')')
+ assert.equal(+el.num.max,n)
+ for(const g of run('new Set(selection().map(q=>q.grupo))')){
+  el.group.value=g
+  run('limit()')
+  assert.equal(+el.num.max,size)
+ }
+}
+console.log('10 clases y 12 PAC OK')
