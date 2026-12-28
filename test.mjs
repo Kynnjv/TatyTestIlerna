@@ -1,7 +1,7 @@
 import vm from 'node:vm'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
-const bank=JSON.parse(fs.readFileSync('preguntas.json')).concat(JSON.parse(fs.readFileSync('ilerna.json')))
+const bank=JSON.parse(fs.readFileSync('preguntas.json')).concat(JSON.parse(fs.readFileSync('ilerna.json')),JSON.parse(fs.readFileSync('repaso.json')))
 assert.equal(new Set(bank.map(q=>q.id)).size,bank.length)
 for(const q of bank){assert.equal(q.opciones.length,4);assert.equal(new Set(q.opciones).size,4);assert.equal(q.explicacionOpciones[q.correcta],q.explicacion);assert.ok(q.opciones[q.correcta]);assert.equal(q.explicacionOpciones.length,q.opciones.length)}
 const el={},ctx={document:{getElementById:id=>el[id]??={},addEventListener(){}},window:{addEventListener(){}},performance,localStorage:{},setInterval(){},scrollTo(){},bankInput:bank}
@@ -42,7 +42,7 @@ run("$('topic').value='Endocrino';limit()")
 assert.equal(+el.num.max,24)
 console.log("Anatomía OK")
 
-assert.equal(bank.length,1068)
+assert.equal(bank.length,1108)
 assert.equal(new Set(bank.map(q=>q.enunciado.toLowerCase().trim())).size,bank.length)
 for (const [i,n] of [180,112,80,76,196].entries()){
  run("s=null;sub="+i+";mode=0;$('topic').value='';$('onlyNew').checked=true;limit()")
@@ -77,4 +77,22 @@ console.log('10 clases y 12 PAC OK')
 
 run("s=null;sub=0;mode=1;$('topic').value='';$('onlyNew').checked=false;limit()")
 assert.equal(+el.num.max,572)
-assert.equal(bank.filter(q=>q.asignatura===0).length,572)
+assert.equal(bank.filter(q=>q.asignatura===0).length,612)
+
+for(const m of [0,1,2]){
+ run('s=null;choose(0);config('+m+')')
+ assert.ok(el.app.innerHTML.includes('Solo preguntas nuevas (180)'))
+ assert.ok(el.app.innerHTML.includes('Repaso general (40)'))
+ run("Object.assign($('onlyReview'),{checked:true,id:'onlyReview'});switchBank($('onlyReview'))")
+ assert.equal(+el.num.max,40)
+ assert.equal(+el.num.value,40)
+ assert.ok(run('selection().every(q=>isReview(q)&&!isNew(q)&&q.fuente.includes("Manual ILERNA"))'))
+ assert.equal(run('new Set(selection().map(q=>q.grupo)).size'),10)
+ run("start({preventDefault(){}});s.a=s.q.map(q=>q.correcta);finish(false)")
+ assert.equal(run('grade(log[0]).mark'),'10.00')
+ run("Object.assign($('onlyNew'),{checked:true,id:'onlyNew'});switchBank($('onlyNew'))")
+ assert.equal(el.onlyReview.checked,false)
+ assert.equal(run('pool().length'),180)
+ assert.ok(run('pool().every(isNew)'))
+}
+console.log("Repaso independiente y filtro de 180 OK")
