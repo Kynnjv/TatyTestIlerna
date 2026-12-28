@@ -29,15 +29,15 @@ assert.ok(run(`bank.every(q=>{
 })`))
 
 run("s=null;sub=0;mode=0;$('topic').value='';limit()")
-assert.equal(+el.num.max,572)
-for(const n of [1,5,10,20,30,50,100,572]){
+assert.equal(+el.num.max,568)
+for(const n of [1,5,10,20,30,50,100,568]){
  run("s=null;$('num').value="+n+";start({preventDefault(){}})")
  assert.equal(run("s.q.length"),n)
  assert.equal(run('new Set(s.q.map(q=>q.id)).size'),n)
 }
 run('s.a=s.q.map(q=>q.correcta);finish(false)')
 assert.equal(run('grade(log[0]).mark'),'10.00')
-assert.equal(JSON.parse(ctx.localStorage.lunaLogV5)[0].q.length,572)
+assert.equal(JSON.parse(ctx.localStorage.lunaLogV5)[0].q.length,568)
 run("$('topic').value='Endocrino';limit()")
 assert.equal(+el.num.max,24)
 console.log("Anatomía OK")
@@ -74,3 +74,7 @@ for(const [i,n,size] of [[0,60,6],[1,120,10]]){
  }
 }
 console.log('10 clases y 12 PAC OK')
+
+run("s=null;sub=0;mode=1;$('topic').value='';$('onlyNew').checked=false;limit()")
+assert.equal(+el.num.max,572)
+assert.equal(bank.filter(q=>q.asignatura===0).length,572)
