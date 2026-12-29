@@ -118,3 +118,17 @@ for(const i of [1,2,3,4]){
  }
 }
 console.log("4 materias · filtros, clases y repaso OK")
+
+const revised=JSON.parse(fs.readFileSync('clases.json'))
+for(const q of revised.questions){
+ assert.match(q.fuente,/diap\. \d+/)
+ assert.equal(q.fuente.includes('Manual ILERNA'),q.asignatura!==2)
+ q.opciones.forEach((o,j)=>assert.ok(q.explicacionOpciones[j].split(' — ').some(t=>t.toLowerCase()===o.toLowerCase())))
+ if(!q.revision)continue
+ const previous=revised.previous[q.id]
+ assert.equal(previous.correcta,q.correcta)
+ const restored=ctx.restoreHistory([{q:[q.id,'r12:'+q.id]}],[{...q,previous}])[0]
+ assert.equal(restored.q[0].enunciado,previous.enunciado)
+ assert.equal(restored.q[1].enunciado,q.enunciado)
+}
+console.log("Revisión, opciones e historial OK")
