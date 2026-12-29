@@ -194,7 +194,7 @@ document.addEventListener('visibilitychange',()=>{if(!s)return;if(document.hidde
 function grade(r){let ok=0,bad=0,total=0,score=0,topics={};r.q.forEach((q,i)=>{let t=topics[q.tema]??={n:0,ok:0};t.n++;total+=q.peso;if(q.correcta===r.a[i]){ok++;t.ok++;score+=q.peso}else if(r.a[i]!=null){bad++;score-=r.pen*q.peso}});return {ok,bad,blank:r.q.length-ok-bad,topics,mark:Math.max(0,10*score/total).toFixed(2)}}
 function saveLog(){
  const byId=new Map(bank.map(q=>[q.id,q]))
- localStorage.lunaLogV5=JSON.stringify(log.map(r=>({...r,q:r.q.map(q=>/^(anat|nr|vt|pac|rep)-/.test(q.id)&&byId.has(q.id)?q.id:q)})))
+ localStorage.lunaLogV5=JSON.stringify(log.map(r=>({...r,q:r.q.map(q=>/^(anat|nr|vt|pac|rep)-/.test(q.id)&&byId.has(q.id)?(q.revision===12?"r12:":"")+q.id:q)})))
 }
 function finish(auto){if(!s)return;s.auto=auto;s.finished=auto?s.end:now();let r=s;deal(r);log.unshift(r);log=log.slice(0,100);saveLog();s=null;save();results(0);submitScore(r)}
 async function submitScore(r){
@@ -213,8 +213,17 @@ function retry(k){let r=log[k];sub=r.sub;mode=3;launch(shuffle(r.q.filter((q,j)=
 function exportResult(k){let r=log[k],rows=[['Asignatura','Nota','Tema','Pregunta','Respuesta','Correcta','Explicación'],...r.q.map((q,i)=>[subjects[r.sub],grade(r).mark,q.tema,q.enunciado,q.opciones[r.a[i]]||'En blanco',q.opciones[q.correcta],q.explicacion])];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(row=>row.map(x=>'"'+x.replaceAll('"','""')+'"').join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='Luna-'+r.start+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 function historyPage(){if(!bank.length)return;if(s&&!s.mode)return review();render('history','<h1>Historial</h1><p>Últimos 100 tests de este navegador.</p>'+(log.length?log.map((r,k)=>`<button class="panel spread full" onclick="results(${k})"><div>${subjects[r.sub]}<br><small>${modes[r.mode]} · ${new Date(r.finished).toLocaleString('es-ES')}</small></div><span class="tag">${grade(r).mark} / 10 →</span></button>`).join(''):'<div class="panel">Todavía no hay tests terminados.</div>')+back('home()','Asignaturas'))}
 function fourOptions(rows){return Array.isArray(rows)&&rows.length>0&&rows.every(q=>q.opciones?.length===4&&new Set(q.opciones).size===4&&q.explicacionOpciones?.length===4)}
-async function init(){await Promise.race([sync(),new Promise(resolve=>setTimeout(resolve,1500))]);try{const [baseRows,extra,manual,reviewRows,classes]=await Promise.all(['preguntas','ilerna','manual','repaso','clases'].map(async name=>(await fetch('./'+name+'.json?v=11',{cache:'no-store'})).json()))
-const rows=[...extra,...reviewRows,...classes.questions,...baseRows.map(q=>q.asignatura===0?{...q,manual:manual[q.id]}:{...q,lookup:classes.links[q.id]})]
+function restoreHistory(entries,rows){
+ const byId=new Map(rows.map(q=>[q.id,q]))
+ return entries.map(r=>({...r,q:r.q.map(item=>{
+  if(typeof item!=='string')return item
+  const revised=item.startsWith('r12:')
+  const current=byId.get(revised?item.slice(4):item)
+  return revised?current:current?.previous||current
+ })})).filter(r=>r.q.every(Boolean))
+}
+async function init(){await Promise.race([sync(),new Promise(resolve=>setTimeout(resolve,1500))]);try{const [baseRows,extra,manual,reviewRows,classes]=await Promise.all(['preguntas','ilerna','manual','repaso','clases'].map(async name=>(await fetch('./'+name+'.json?v=12',{cache:'no-store'})).json()))
+const rows=[...extra,...reviewRows,...classes.questions.map(q=>classes.previous?.[q.id]?{...q,previous:classes.previous[q.id]}:q),...baseRows.map(q=>q.asignatura===0?{...q,manual:manual[q.id]}:{...q,lookup:classes.links[q.id]})]
 if(classes.questions.length!==400||reviewRows.length!==40||extra.length<180||Object.keys(manual).length<392)throw Error('Datos incompletos')
-if(!fourOptions(rows))throw Error('Banco anterior');bank=rows;try{localStorage.lunaBank=JSON.stringify(bank)}catch{}}catch{bank=JSON.parse(localStorage.lunaBank||'[]')}if(bank.filter(isReview).length!==200||!bank.some(q=>q.id==='pac-120')||!fourOptions(bank)||!bank.some(q=>q.id==='nr-520')){bank=[];$('app').innerHTML='<p>Conectate para cargar el banco actualizado. Tu progreso está guardado.</p><button class="primary" onclick="location.reload()">Reintentar</button>';return}const byId=new Map(bank.map(q=>[q.id,q]));log=log.map(r=>({...r,q:r.q.map(q=>typeof q==='string'?byId.get(q):q)})).filter(r=>r.q.every(Boolean));if(s){s.q=s.q.map(upgrade);s.orders.forEach((order,i)=>{if(order.length===3&&s.q[i].opciones.length===4)order.push(3)});save()}if(view!=='result')home();tick()}
+if(!fourOptions(rows))throw Error('Banco anterior');bank=rows;try{localStorage.lunaBank=JSON.stringify(bank)}catch{}}catch{bank=JSON.parse(localStorage.lunaBank||'[]')}if(bank.filter(isReview).length!==200||!bank.some(q=>q.id==='pac-120')||!fourOptions(bank)||!bank.some(q=>q.id==='nr-520')){bank=[];$('app').innerHTML='<p>Conectate para cargar el banco actualizado. Tu progreso está guardado.</p><button class="primary" onclick="location.reload()">Reintentar</button>';return}log=restoreHistory(log,bank);if(s){s.q=s.q.map(upgrade);s.orders.forEach((order,i)=>{if(order.length===3&&s.q[i].opciones.length===4)order.push(3)});save()}if(view!=='result')home();tick()}
 init()
